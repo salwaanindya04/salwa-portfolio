@@ -51,20 +51,23 @@
 
       <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
-          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
-          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
-          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
-          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#home" class="nav-link active" data-section="home" data-i18n="nav_home">Home</a></li>
+          <li><a href="#education" class="nav-link" data-section="education" data-i18n="nav_edu">Education</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills" data-i18n="nav_skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects" data-i18n="nav_projects">Projects</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience" data-i18n="nav_exp">Experience</a></li>
 
-          <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications &amp; Training</a></li>
-          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+          <li><a href="#certifications" class="nav-link" data-section="certifications" data-i18n="nav_cert">Certifications &amp; Training</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav_contact">Contact</a></li>
         </ul>
 
       </nav>
 
       <div class="header-actions">
-
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="id" aria-pressed="false">ID</button>
+        </div>
 
         <button
           type="button"
@@ -90,46 +93,53 @@
         <span class="ambient-orb ambient-orb-secondary"></span>
       </div>
 
-      <div class="container hero-grid section-bubble">
-        <div class="hero-content">
-          <span class="section-index hero-enter" style="--enter-delay: 40ms;">01 / ABOUT ME</span>
+      <div class="container section-bubble hero-card-bubble">
+        <span class="section-index hero-enter" style="--enter-delay: 20ms;" data-i18n="idx_about">01 / ABOUT ME</span>
 
-          <h1 class="hero-title hero-enter" id="hero-title" style="--enter-delay: 110ms;">Salwa Anindya Wahono</h1>
+        <div class="hero-profile-body">
+          <div class="hero-profile-header">
+            <div class="hero-avatar-ring hero-enter" style="--enter-delay: 80ms;">
+              <img
+                src="assets/profile-salwa.jpeg"
+                alt="Portrait of Salwa Anindya Wahono"
+                class="hero-avatar-img"
+                draggable="false"
+              >
+            </div>
 
-          <div class="hero-bio hero-enter" style="--enter-delay: 180ms;">
-            <p class="hero-description">
-              I am <strong>Salwa Anindya Wahono</strong>, a seventh-semester Applied Bachelor (D4) student in Telecommunication Engineering within the Department of Electrical Engineering at Politeknik Negeri Semarang, with a focus on telecommunications systems, computer networking, and network infrastructure.
+            <div class="hero-identity-meta">
+              <h1 class="hero-title hero-enter" id="hero-title" style="--enter-delay: 120ms;">Salwa Anindya Wahono</h1>
+              <p class="hero-role-line hero-enter" style="--enter-delay: 150ms;" data-i18n="hero_role">
+                D4 in Telecommunication Engineering &bull; Politeknik Negeri Semarang
+              </p>
+              <div class="hero-focus-pills hero-enter" style="--enter-delay: 175ms;">
+                <span class="hero-focus-pill" data-i18n="hero_pill_1">Telecommunication Systems</span>
+                <span class="hero-focus-pill" data-i18n="hero_pill_2">Computer Networking</span>
+                <span class="hero-focus-pill" data-i18n="hero_pill_3">Optical Fiber &amp; Operations</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-divider" aria-hidden="true"></div>
+
+          <div class="hero-bio hero-enter" style="--enter-delay: 190ms;">
+            <p class="hero-description" data-i18n="hero_bio_1">
+              Hello!! I am <strong>Salwa Anindya Wahono</strong>, a seventh-semester Applied Bachelor (D4) student in Telecommunication Engineering within the Department of Electrical Engineering at Politeknik Negeri Semarang, with a focus on telecommunications systems, computer networking, and network infrastructure.
             </p>
-            <p class="hero-description">
+            <p class="hero-description" data-i18n="hero_bio_2">
               Through academic projects, campus organizational involvement, and industry internship experience, I have built hands-on familiarity with network operations, monitoring, and troubleshooting, and I am committed to advancing my technical expertise to help deliver reliable and efficient network systems.
             </p>
           </div>
 
-          <div class="hero-actions hero-enter" style="--enter-delay: 300ms;">
+          <div class="hero-actions hero-enter" style="--enter-delay: 240ms;">
             <a href="#education" class="btn btn-primary" id="explorePortfolioBtn">
-              <span>Explore My Portfolio</span>
+              <span data-i18n="hero_cta">Explore My Portfolio</span>
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"/>
                 <polyline points="12 5 19 12 12 19"/>
               </svg>
             </a>
-
           </div>
-
-
-        </div>
-
-        <div class="hero-visual hero-enter" style="--enter-delay: 200ms;">
-          <figure class="profile-frame">
-            <img
-              src="assets/profile-salwa.jpeg"
-              alt="Portrait of Salwa Anindya Wahono"
-              width="480"
-              height="560"
-              class="profile-image"
-              draggable="false"
-            >
-          </figure>
         </div>
       </div>
     </section>
@@ -139,9 +149,9 @@
       <div class="section-decorative-dot" aria-hidden="true"></div>
       <div class="container section-bubble">
         <header class="section-header reveal">
-          <span class="section-index">02 / EDUCATION</span>
-          <h2 class="section-title" id="education-title">Academic Background</h2>
-          <p class="section-subtitle">Academic background in telecommunication engineering and science.</p>
+          <span class="section-index" data-i18n="idx_edu">02 / EDUCATION</span>
+          <h2 class="section-title" id="education-title" data-i18n="edu_title">Academic Background</h2>
+          <p class="section-subtitle" data-i18n="edu_sub">Academic background in telecommunication engineering and science.</p>
         </header>
 
         <ol class="timeline">
@@ -149,10 +159,10 @@
             <div class="timeline-marker" aria-hidden="true"></div>
             <div class="timeline-card card">
               <div class="timeline-header">
-                <span class="badge badge-pink">Applied Bachelor &bull; D4</span>
+                <span class="badge badge-pink" data-i18n="edu_d4_badge">Applied Bachelor &bull; D4</span>
               </div>
               <h3 class="timeline-title">Politeknik Negeri Semarang</h3>
-              <p class="timeline-degree">D4 in Telecommunication Engineering &bull; Department of Electrical Engineering</p>
+              <p class="timeline-degree" data-i18n="edu_d4_deg">D4 in Telecommunication Engineering &bull; Department of Electrical Engineering</p>
             </div>
           </li>
 
@@ -160,10 +170,10 @@
             <div class="timeline-marker timeline-marker-muted" aria-hidden="true"></div>
             <div class="timeline-card card">
               <div class="timeline-header">
-                <span class="badge badge-muted">High School</span>
+                <span class="badge badge-muted" data-i18n="edu_hs_badge">High School</span>
               </div>
               <h3 class="timeline-title">SMA Islam Sultan Agung 1 Semarang</h3>
-              <p class="timeline-degree">Science (IPA)</p>
+              <p class="timeline-degree" data-i18n="edu_hs_deg">Science (IPA)</p>
             </div>
           </li>
         </ol>
@@ -174,16 +184,16 @@
     <section class="section section-tinted" id="skills" aria-labelledby="skills-title">
       <div class="container section-bubble">
         <header class="section-header reveal">
-          <span class="section-index">03 / SKILLS &amp; TOOLS</span>
-          <h2 class="section-title" id="skills-title">Capabilities, Competencies &amp; Tools</h2>
-          <p class="section-subtitle">Categorized technical proficiencies, software &amp; hardware tools, interpersonal strengths, and language skills supporting telecommunication engineering work.</p>
+          <span class="section-index" data-i18n="idx_skills">03 / SKILLS &amp; TOOLS</span>
+          <h2 class="section-title" id="skills-title" data-i18n="skills_title">Capabilities, Competencies &amp; Tools</h2>
+          <p class="section-subtitle" data-i18n="skills_sub">Categorized technical proficiencies, software &amp; hardware tools, interpersonal strengths, and language skills supporting telecommunication engineering work.</p>
         </header>
 
         <div class="skills-layout">
           <!-- Technical Skills -->
           <div class="skills-group reveal">
             <div class="skills-group-header">
-              <h3 class="skills-group-title">Technical Skills</h3>
+              <h3 class="skills-group-title" data-i18n="tech_title">Technical Skills</h3>
             </div>
 
             <div class="tools-categories">
@@ -191,7 +201,7 @@
               <article class="tool-category-card card reveal" data-delay="40">
                 <div class="tool-category-head">
                   <span class="tool-category-index">A</span>
-                  <h4 class="tool-category-title">Network Operations &amp; Infrastructure</h4>
+                  <h4 class="tool-category-title" data-i18n="tech_cat_a">Network Operations &amp; Infrastructure</h4>
                 </div>
                 <ul class="tool-tag-grid">
                   <li class="tool-pill">
@@ -247,7 +257,7 @@
               <article class="tool-category-card card reveal" data-delay="90">
                 <div class="tool-category-head">
                   <span class="tool-category-index">B</span>
-                  <h4 class="tool-category-title">Devices, Protocols &amp; Tools</h4>
+                  <h4 class="tool-category-title" data-i18n="tech_cat_b">Devices, Protocols &amp; Tools</h4>
                 </div>
                 <ul class="tool-tag-grid">
                   <li class="tool-pill">
@@ -311,7 +321,7 @@
               <article class="tool-category-card card reveal" data-delay="140">
                 <div class="tool-category-head">
                   <span class="tool-category-index">C</span>
-                  <h4 class="tool-category-title">Productivity &amp; Documentation</h4>
+                  <h4 class="tool-category-title" data-i18n="tech_cat_c">Productivity &amp; Documentation</h4>
                 </div>
                 <ul class="tool-tag-grid">
                   <li class="tool-pill">
@@ -360,16 +370,16 @@
           <!-- Tools & Software -->
           <div class="skills-group reveal" id="tools" data-delay="60">
             <div class="skills-group-header">
-              <h3 class="skills-group-title">Tools</h3>
+              <h3 class="skills-group-title" data-i18n="tools_title">Tools</h3>
             </div>
-            <p class="tools-intro">Software, platforms, networking equipment, and technical tools used and practiced across academic labs and internship operations.</p>
+            <p class="tools-intro" data-i18n="tools_intro">Software, platforms, networking equipment, and technical tools used and practiced across academic labs and internship operations.</p>
 
             <div class="tools-categories">
               <!-- A. Networking & Network Operations -->
               <article class="tool-category-card card reveal" data-delay="40">
                 <div class="tool-category-head">
                   <span class="tool-category-index">A</span>
-                  <h4 class="tool-category-title">Networking &amp; Network Operations</h4>
+                  <h4 class="tool-category-title" data-i18n="tools_cat_a">Networking &amp; Network Operations</h4>
                 </div>
                 <ul class="tool-tag-grid">
                   <li class="tool-pill">
@@ -434,7 +444,7 @@
               <article class="tool-category-card card reveal" data-delay="90">
                 <div class="tool-category-head">
                   <span class="tool-category-index">B</span>
-                  <h4 class="tool-category-title">Telecommunication &amp; Network Planning</h4>
+                  <h4 class="tool-category-title" data-i18n="tools_cat_b">Telecommunication &amp; Network Planning</h4>
                 </div>
                 <ul class="tool-tag-grid">
                   <li class="tool-pill">
@@ -487,7 +497,7 @@
               <article class="tool-category-card card reveal" data-delay="140">
                 <div class="tool-category-head">
                   <span class="tool-category-index">C</span>
-                  <h4 class="tool-category-title">Programming &amp; Development</h4>
+                  <h4 class="tool-category-title" data-i18n="tools_cat_c">Programming &amp; Development</h4>
                 </div>
                 <ul class="tool-tag-grid">
                   <li class="tool-pill">
@@ -593,7 +603,7 @@
           <!-- Soft Skills -->
           <div class="skills-group reveal" data-delay="100">
             <div class="skills-group-header">
-              <h3 class="skills-group-title">Soft Skills</h3>
+              <h3 class="skills-group-title" data-i18n="soft_title">Soft Skills</h3>
             </div>
 
             <div class="skills-grid">
@@ -603,8 +613,8 @@
                     <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
                   </svg>
                 </div>
-                <h4 class="skill-name">Communication</h4>
-                <p class="skill-desc">Clear and structured communication across technical teams and stakeholders.</p>
+                <h4 class="skill-name" data-i18n="soft_1_name">Communication</h4>
+                <p class="skill-desc" data-i18n="soft_1_desc">Clear and structured communication across technical teams and stakeholders.</p>
               </article>
 
               <article class="skill-card card">
@@ -616,8 +626,8 @@
                     <path d="M15 14c2.5 0 4.5 1.8 4.8 4.5"/>
                   </svg>
                 </div>
-                <h4 class="skill-name">Teamwork</h4>
-                <p class="skill-desc">Collaborative coordination across cross-functional projects and team environments.</p>
+                <h4 class="skill-name" data-i18n="soft_2_name">Teamwork</h4>
+                <p class="skill-desc" data-i18n="soft_2_desc">Collaborative coordination across cross-functional projects and team environments.</p>
               </article>
 
               <article class="skill-card card">
@@ -626,8 +636,8 @@
                     <polygon points="12 2 15 8.5 22 9.3 17 14 18.5 21 12 17.5 5.5 21 7 14 2 9.3 9 8.5 12 2"/>
                   </svg>
                 </div>
-                <h4 class="skill-name">Problem Solving</h4>
-                <p class="skill-desc">Analytical root-cause identification and systematic issue resolution.</p>
+                <h4 class="skill-name" data-i18n="soft_3_name">Problem Solving</h4>
+                <p class="skill-desc" data-i18n="soft_3_desc">Analytical root-cause identification and systematic issue resolution.</p>
               </article>
 
               <article class="skill-card card">
@@ -637,8 +647,8 @@
                     <polyline points="12 7 12 12 15.5 14"/>
                   </svg>
                 </div>
-                <h4 class="skill-name">Time Management</h4>
-                <p class="skill-desc">Effective prioritization and reliable execution across concurrent responsibilities.</p>
+                <h4 class="skill-name" data-i18n="soft_4_name">Time Management</h4>
+                <p class="skill-desc" data-i18n="soft_4_desc">Effective prioritization and reliable execution across concurrent responsibilities.</p>
               </article>
             </div>
           </div>
@@ -646,7 +656,7 @@
           <!-- Languages -->
           <div class="skills-group reveal" data-delay="140">
             <div class="skills-group-header">
-              <h3 class="skills-group-title">Languages</h3>
+              <h3 class="skills-group-title" data-i18n="lang_title">Languages</h3>
             </div>
 
             <div class="skills-grid skills-grid-2">
@@ -662,7 +672,7 @@
                   </svg>
                 </div>
                 <h4 class="skill-name">Bahasa Indonesia</h4>
-                <p class="skill-desc">Native proficiency for professional, academic, and technical communication.</p>
+                <p class="skill-desc" data-i18n="lang_1_desc">Native proficiency for professional, academic, and technical communication.</p>
               </article>
 
               <article class="skill-card card">
@@ -673,8 +683,8 @@
                     <path d="M12 3a15 15 0 0 1 4 9 15 15 0 0 1-4 9 15 15 0 0 1-4-9 15 15 0 0 1 4-9z"/>
                   </svg>
                 </div>
-                <h4 class="skill-name">English</h4>
-                <p class="skill-desc">Working proficiency for technical documentation, engineering workflows, and collaboration.</p>
+                <h4 class="skill-name" data-i18n="lang_2_name">English</h4>
+                <p class="skill-desc" data-i18n="lang_2_desc">Working proficiency for technical documentation, engineering workflows, and collaboration.</p>
               </article>
             </div>
           </div>
@@ -686,9 +696,9 @@
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="container section-bubble">
         <header class="section-header reveal">
-          <span class="section-index">04 / PROJECTS</span>
-          <h2 class="section-title" id="projects-title">Academic &amp; Technical Projects</h2>
-          <p class="section-subtitle">Applied engineering projects developed during university coursework.</p>
+          <span class="section-index" data-i18n="idx_projects">04 / PROJECTS</span>
+          <h2 class="section-title" id="projects-title" data-i18n="proj_title">Academic &amp; Technical Projects</h2>
+          <p class="section-subtitle" data-i18n="proj_sub">Applied engineering projects developed during university coursework.</p>
         </header>
 
         <div class="experience-grid" id="projectsGrid">
@@ -696,14 +706,14 @@
           <article class="card experience-card reveal" data-delay="40">
             <div class="experience-top">
               <div>
-                <span class="badge badge-pink">Academic Project &bull; IoT</span>
+                <span class="badge badge-pink" data-i18n="p1_badge">Academic Project &bull; IoT</span>
                 <h3 class="experience-role">Cyber Flare</h3>
-                <p class="experience-org">IoT-Based Early Fire Detection System</p>
+                <p class="experience-org" data-i18n="p1_org">IoT-Based Early Fire Detection System</p>
               </div>
             </div>
 
             <p class="card-text">
-              Cyber Flare is an IoT-based early fire detection system using a Flame Sensor and ESP32. The system detects fire, automatically activates a buzzer as an alarm, and captures photos when fire is detected. Real-time conditions can be monitored through a web server with real-time camera monitoring and remote access powered by ngrok.
+              <span data-i18n="p1_desc">Cyber Flare is an IoT-based early fire detection system using a Flame Sensor and ESP32. The system detects fire, automatically activates a buzzer as an alarm, and captures photos when fire is detected. Real-time conditions can be monitored through a web server with real-time camera monitoring and remote access powered by ngrok.</span>
             </p>
 
             <div class="tag-row">
@@ -717,9 +727,9 @@
 
             <div class="exp-docs">
               <div class="exp-docs-head">
-                <span class="mono-label">DOCUMENTATION</span>
+                <span class="mono-label" data-i18n="doc_label">DOCUMENTATION</span>
                 <button type="button" class="exp-docs-all-btn" data-gallery-open="cyberflare" data-gallery-index="0">
-                  View all 3 photos
+                  <span data-i18n="p1_view_all">View all 3 photos</span>
                 </button>
               </div>
               <div class="exp-docs-grid" data-gallery-group="cyberflare">
@@ -739,14 +749,14 @@
           <article class="card experience-card reveal" data-delay="100">
             <div class="experience-top">
               <div>
-                <span class="badge badge-pink">Academic Project &bull; RF &amp; Antenna</span>
-                <h3 class="experience-role">900 MHz Rectangular Microstrip Patch Antenna for LoRa</h3>
+                <span class="badge badge-pink" data-i18n="p2_badge">Academic Project &bull; RF &amp; Antenna</span>
+                <h3 class="experience-role" data-i18n="p2_role">900 MHz Rectangular Microstrip Patch Antenna for LoRa</h3>
                 <p class="experience-org">Politeknik Negeri Semarang</p>
               </div>
             </div>
 
             <p class="card-text">
-              Designed and developed a 900 MHz rectangular microstrip patch antenna for LoRa communication, covering CST Studio Suite simulation, PCB etching and soldering, and testing with a Vector Network Analyzer (VNA) and Spectrum Analyzer.
+              <span data-i18n="p2_desc">Designed and developed a 900 MHz rectangular microstrip patch antenna for LoRa communication, covering CST Studio Suite simulation, PCB etching and soldering, and testing with a Vector Network Analyzer (VNA) and Spectrum Analyzer.</span>
             </p>
 
             <div class="tag-row">
@@ -760,9 +770,9 @@
 
             <div class="exp-docs">
               <div class="exp-docs-head">
-                <span class="mono-label">DOCUMENTATION</span>
+                <span class="mono-label" data-i18n="doc_label">DOCUMENTATION</span>
                 <button type="button" class="exp-docs-all-btn" data-gallery-open="antenna" data-gallery-index="0">
-                  View all 6 photos
+                  <span data-i18n="p2_view_all">View all 6 photos</span>
                 </button>
               </div>
               <div class="exp-docs-grid" data-gallery-group="antenna">
@@ -787,14 +797,14 @@
           <article class="card experience-card reveal" data-delay="140">
             <div class="experience-top">
               <div>
-                <span class="badge badge-pink">Academic Project &bull; Network Planning</span>
-                <h3 class="experience-role">Building Network Design &amp; Cost Estimation (RAB)</h3>
+                <span class="badge badge-pink" data-i18n="p3_badge">Academic Project &bull; Network Planning</span>
+                <h3 class="experience-role" data-i18n="p3_role">Building Network Design &amp; Cost Estimation (RAB)</h3>
                 <p class="experience-org">Dinas Arsip dan Perpustakaan Kota Semarang</p>
               </div>
             </div>
 
             <p class="card-text">
-              Designed an Extended Star LAN architecture across two library floors and an office building using Cisco Packet Tracer, implementing 5 segmented VLANs (VLAN 10&ndash;50), centralized DHCP, and fiber-optic backbone links. Conducted room-level device analysis, connectivity testing, and infrastructure Cost Estimation (RAB).
+              <span data-i18n="p3_desc">Designed an Extended Star LAN architecture across two library floors and an office building using Cisco Packet Tracer, implementing 5 segmented VLANs (VLAN 10&ndash;50), centralized DHCP, and fiber-optic backbone links. Conducted room-level device analysis, connectivity testing, and infrastructure Cost Estimation (RAB).</span>
             </p>
 
             <div class="tag-row">
@@ -806,9 +816,9 @@
 
             <div class="exp-docs">
               <div class="exp-docs-head">
-                <span class="mono-label">DOCUMENTATION</span>
+                <span class="mono-label" data-i18n="doc_label">DOCUMENTATION</span>
                 <button type="button" class="exp-docs-all-btn" data-gallery-open="networkdesign" data-gallery-index="0">
-                  View all 2 photos
+                  <span data-i18n="p3_view_all">View all 2 photos</span>
                 </button>
               </div>
               <div class="exp-docs-grid" data-gallery-group="networkdesign">
@@ -826,14 +836,14 @@
           <article class="card experience-card reveal" data-delay="180">
             <div class="experience-top">
               <div>
-                <span class="badge badge-pink">Final Year Project &bull; On-Going</span>
-                <h3 class="experience-role">Real-Time Fiber Optic Link Health Monitoring System</h3>
-                <p class="experience-org">SFP+ DOM Telemetry on Ruckus ICX Switches with AI-Assisted Analysis</p>
+                <span class="badge badge-pink" data-i18n="p4_badge">Final Year Project &bull; On-Going</span>
+                <h3 class="experience-role" data-i18n="p4_role">Real-Time Fiber Optic Link Health Monitoring System</h3>
+                <p class="experience-org" data-i18n="p4_org">SFP+ DOM Telemetry on Ruckus ICX Switches with AI-Assisted Analysis</p>
               </div>
             </div>
 
             <p class="card-text">
-              Currently developing a real-time fiber optic link health monitoring system utilizing SFP+ Digital Optical Monitoring (DOM) telemetry (TX/RX optical power, temperature, and laser bias current) polled from Ruckus ICX switches via SNMP, stored in InfluxDB, and visualized in Grafana. Planned integration includes AI-driven trend analysis and automated diagnostic recommendations on the dashboard for proactive fault prevention.
+              <span data-i18n="p4_desc">Currently developing a real-time fiber optic link health monitoring system utilizing SFP+ Digital Optical Monitoring (DOM) telemetry (TX/RX optical power, temperature, and laser bias current) polled from Ruckus ICX switches via SNMP, stored in InfluxDB, and visualized in Grafana. Planned integration includes AI-driven trend analysis and automated diagnostic recommendations on the dashboard for proactive fault prevention.</span>
             </p>
 
             <div class="tag-row">
@@ -846,8 +856,8 @@
 
             <div class="exp-docs">
               <div class="exp-docs-head">
-                <span class="mono-label">DOCUMENTATION</span>
-                <span class="exp-docs-status">Documentation not yet available &mdash; project still in progress</span>
+                <span class="mono-label" data-i18n="doc_label">DOCUMENTATION</span>
+                <span class="exp-docs-status" data-i18n="p4_status">Documentation not yet available &mdash; project still in progress</span>
               </div>
             </div>
           </article>
@@ -859,9 +869,9 @@
     <section class="section section-tinted" id="experience" aria-labelledby="experience-title">
       <div class="container section-bubble">
         <header class="section-header reveal">
-          <span class="section-index">05 / EXPERIENCE</span>
-          <h2 class="section-title" id="experience-title">Internship &amp; Organizational Experience</h2>
-          <p class="section-subtitle">Hands-on industry internship in network operations and active involvement in campus organization.</p>
+          <span class="section-index" data-i18n="idx_exp">05 / EXPERIENCE</span>
+          <h2 class="section-title" id="experience-title" data-i18n="exp_title">Internship &amp; Organizational Experience</h2>
+          <p class="section-subtitle" data-i18n="exp_sub">Hands-on industry internship in network operations and active involvement in campus organization.</p>
         </header>
 
         <div class="experience-grid" id="experienceGrid">
@@ -869,22 +879,22 @@
           <article class="card experience-card reveal" data-category="internship" data-delay="40">
             <div class="experience-top">
               <div>
-                <span class="badge badge-pink">Internship</span>
-                <h3 class="experience-role">Network Operations Intern</h3>
+                <span class="badge badge-pink" data-i18n="exp_intern_badge">Internship</span>
+                <h3 class="experience-role" data-i18n="exp_intern_role">Network Operations Intern</h3>
                 <p class="experience-org">PT Integrasi Jaringan Ekosistem (Weave)</p>
               </div>
             </div>
 
             <p class="card-text">
-              Supported field and operations teams in FTTH asset management, railway station equipment migrations, and MPLS network monitoring and troubleshooting.
+              <span data-i18n="exp_intern_desc">Supported field and operations teams in FTTH asset management, railway station equipment migrations, and MPLS network monitoring and troubleshooting.</span>
             </p>
 
             <ul class="bullet-list">
-              <li>Managed and validated FTTH network assets, including coordinates, asset identification, naming standards, and network documentation.</li>
-              <li>Processed and mapped Fiber Optic and FTTH assets and routes, validating data against KMZ files and network topology.</li>
-              <li>Performed on-site network operations across multiple railway stations, including CRS and Huawei equipment migration, SFP installation and activation, Nokia MPLS router activation, core and port validation, and Viberlink migration.</li>
-              <li>Monitored and troubleshot Huawei and Nokia MPLS networks, verifying interfaces, VLANs, MAC addresses, ARP tables, and connectivity.</li>
-              <li>Configured CRS/CRS326 devices and performed network acquisition, device validation, and troubleshooting.</li>
+              <li data-i18n="exp_i_1">Managed and validated FTTH network assets, including coordinates, asset identification, naming standards, and network documentation.</li>
+              <li data-i18n="exp_i_2">Processed and mapped Fiber Optic and FTTH assets and routes, validating data against KMZ files and network topology.</li>
+              <li data-i18n="exp_i_3">Performed on-site network operations across multiple railway stations, including CRS and Huawei equipment migration, SFP installation and activation, Nokia MPLS router activation, core and port validation, and Viberlink migration.</li>
+              <li data-i18n="exp_i_4">Monitored and troubleshot Huawei and Nokia MPLS networks, verifying interfaces, VLANs, MAC addresses, ARP tables, and connectivity.</li>
+              <li data-i18n="exp_i_5">Configured CRS/CRS326 devices and performed network acquisition, device validation, and troubleshooting.</li>
             </ul>
 
             <div class="tag-row">
@@ -897,9 +907,9 @@
 
             <div class="exp-docs">
               <div class="exp-docs-head">
-                <span class="mono-label">DOCUMENTATION</span>
+                <span class="mono-label" data-i18n="doc_label">DOCUMENTATION</span>
                 <button type="button" class="exp-docs-all-btn" data-gallery-open="internship" data-gallery-index="0">
-                  View all 9 photos
+                  <span data-i18n="exp_intern_view_all">View all 9 photos</span>
                 </button>
               </div>
               <div class="exp-docs-grid" data-gallery-group="internship">
@@ -928,23 +938,23 @@
           <article class="card experience-card reveal" data-category="organization" data-delay="120">
             <div class="experience-top">
               <div>
-                <span class="badge badge-pink">Organization</span>
-                <h3 class="experience-role">Staff of Public Relations</h3>
+                <span class="badge badge-pink" data-i18n="exp_org_badge">Organization</span>
+                <h3 class="experience-role" data-i18n="exp_org_role">Staff of Public Relations</h3>
                 <p class="experience-org">Polytechnic English Conversation Club (PECC)</p>
                 <p class="experience-suborg">Politeknik Negeri Semarang</p>
               </div>
             </div>
 
             <p class="card-text">
-              Coordinated internal communications, digital media outreach, and event leadership across student club initiatives and campus competitions.
+              <span data-i18n="exp_org_desc">Coordinated internal communications, digital media outreach, and event leadership across student club initiatives and campus competitions.</span>
             </p>
 
             <ul class="bullet-list">
-              <li>Handled internal communications and official correspondence, contributing to more than 10 PECC activities.</li>
-              <li>Managed PECC's Instagram and promotional materials, including content planning, copywriting, and promotional design.</li>
-              <li>Served as Head of Publication and Documentation (PDD) for internal events.</li>
-              <li>Served as Vice Chief Organizer for the Hection 12.0 Head Committee Election and English Internal Competition 2024.</li>
-              <li>Led Internal Public Relations for the PECC Anniversary and Charity Event, coordinating committees, communications, and documentation.</li>
+              <li data-i18n="exp_o_1">Handled internal communications and official correspondence, contributing to more than 10 PECC activities.</li>
+              <li data-i18n="exp_o_2">Managed PECC's Instagram and promotional materials, including content planning, copywriting, and promotional design.</li>
+              <li data-i18n="exp_o_3">Served as Head of Publication and Documentation (PDD) for internal events.</li>
+              <li data-i18n="exp_o_4">Served as Vice Chief Organizer for the Hection 12.0 Head Committee Election and English Internal Competition 2024.</li>
+              <li data-i18n="exp_o_5">Led Internal Public Relations for the PECC Anniversary and Charity Event, coordinating committees, communications, and documentation.</li>
             </ul>
 
             <div class="tag-row">
@@ -956,9 +966,9 @@
 
             <div class="exp-docs">
               <div class="exp-docs-head">
-                <span class="mono-label">DOCUMENTATION</span>
+                <span class="mono-label" data-i18n="doc_label">DOCUMENTATION</span>
                 <button type="button" class="exp-docs-all-btn" data-gallery-open="organization" data-gallery-index="0">
-                  View all 5 photos
+                  <span data-i18n="exp_org_view_all">View all 5 photos</span>
                 </button>
               </div>
               <div class="exp-docs-grid" data-gallery-group="organization">
@@ -985,9 +995,9 @@
     <section class="section section-blush" id="certifications" aria-labelledby="certifications-title">
       <div class="container section-bubble">
         <header class="section-header reveal">
-          <span class="section-index">06 / CERTIFICATIONS &amp; TRAINING</span>
-          <h2 class="section-title" id="certifications-title">Certifications &amp; Training</h2>
-          <p class="section-subtitle">Verified industry internship credentials and networking certifications organized by category.</p>
+          <span class="section-index" data-i18n="idx_cert">06 / CERTIFICATIONS &amp; TRAINING</span>
+          <h2 class="section-title" id="certifications-title" data-i18n="cert_title">Certifications &amp; Training</h2>
+          <p class="section-subtitle" data-i18n="cert_sub">Verified industry internship credentials and networking certifications organized by category.</p>
         </header>
 
         <!-- Segmented Category Selector -->
@@ -1002,7 +1012,7 @@
               aria-controls="certPanelAcademic"
               data-cert-category="academic"
             >
-              <span>Academic</span>
+              <span data-i18n="cert_tab_acad">Academic</span>
             </button>
             <button
               type="button"
@@ -1013,7 +1023,7 @@
               aria-controls="certPanelInternship"
               data-cert-category="internship"
             >
-              <span>Internship</span>
+              <span data-i18n="cert_tab_intern">Internship</span>
             </button>
             <button
               type="button"
@@ -1024,7 +1034,7 @@
               aria-controls="certPanelOrganization"
               data-cert-category="organization"
             >
-              <span>Organization</span>
+              <span data-i18n="cert_tab_org">Organization</span>
             </button>
           </div>
         </div>
@@ -1041,10 +1051,10 @@
           <div class="certificates-grid certificates-grid-single">
             <article class="card certificate-card certificate-card-featured">
               <div class="certificate-header">
-                <h3 class="certificate-title">Certificate of Internship</h3>
+                <h3 class="certificate-title" data-i18n="cert_intern_title">Certificate of Internship</h3>
                 <p class="certificate-issuer">PT. Integrasi Jaringan Ekosistem (WEAVE)</p>
-                <p class="certificate-role">Position: Inventory Management Support</p>
-                <p class="certificate-date">2 February &ndash; 31 July 2026</p>
+                <p class="certificate-role" data-i18n="cert_intern_role">Position: Inventory Management Support</p>
+                <p class="certificate-date" data-i18n="cert_intern_date">2 February &ndash; 31 July 2026</p>
               </div>
 
               <div class="certificate-media certificate-media-clickable" data-gallery-open="cert_internship" data-gallery-index="0" role="button" tabindex="0" aria-label="Open Certificate of Internship">
@@ -1064,7 +1074,7 @@
                   data-gallery-open="cert_internship"
                   data-gallery-index="0"
                 >
-                  <span>View Certificate</span>
+                  <span data-i18n="view_cert">View Certificate</span>
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                     <line x1="7" y1="17" x2="17" y2="7"/>
                     <polyline points="7 7 17 7 17 17"/>
@@ -1109,7 +1119,7 @@
                   data-gallery-open="cert_academic"
                   data-gallery-index="0"
                 >
-                  <span>View Certificate</span>
+                  <span data-i18n="view_cert">View Certificate</span>
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                     <line x1="7" y1="17" x2="17" y2="7"/>
                     <polyline points="7 7 17 7 17 17"/>
@@ -1143,7 +1153,7 @@
                   data-gallery-open="cert_academic"
                   data-gallery-index="1"
                 >
-                  <span>View Certificate</span>
+                  <span data-i18n="view_cert">View Certificate</span>
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                     <line x1="7" y1="17" x2="17" y2="7"/>
                     <polyline points="7 7 17 7 17 17"/>
@@ -1177,7 +1187,7 @@
                   data-gallery-open="cert_academic"
                   data-gallery-index="2"
                 >
-                  <span>View Certificate</span>
+                  <span data-i18n="view_cert">View Certificate</span>
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                     <line x1="7" y1="17" x2="17" y2="7"/>
                     <polyline points="7 7 17 7 17 17"/>
@@ -1200,10 +1210,10 @@
           <div class="certificates-grid certificates-grid-single">
             <article class="card certificate-card certificate-card-featured">
               <div class="certificate-header">
-                <h3 class="certificate-title">Certificate of Organization</h3>
+                <h3 class="certificate-title" data-i18n="cert_org_title">Certificate of Organization</h3>
                 <p class="certificate-issuer">Polytechnic English Conversation Club (PECC) &bull; Politeknik Negeri Semarang</p>
-                <p class="certificate-role">Position: Staff of Public Relation Department</p>
-                <p class="certificate-date">2024/2025 Term</p>
+                <p class="certificate-role" data-i18n="cert_org_role">Position: Staff of Public Relation Department</p>
+                <p class="certificate-date" data-i18n="cert_org_date">2024/2025 Term</p>
               </div>
 
               <div class="certificate-media certificate-media-clickable" data-gallery-open="cert_organization" data-gallery-index="0" role="button" tabindex="0" aria-label="Open PECC Certificate">
@@ -1227,7 +1237,7 @@
                   data-gallery-open="cert_organization"
                   data-gallery-index="0"
                 >
-                  <span>View Certificate</span>
+                  <span data-i18n="view_cert">View Certificate</span>
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                     <line x1="7" y1="17" x2="17" y2="7"/>
                     <polyline points="7 7 17 7 17 17"/>
@@ -1245,10 +1255,10 @@
       <div class="container section-bubble">
         <div class="contact-layout">
           <header class="section-header reveal">
-            <span class="section-index">07 / CONTACT</span>
-            <h2 class="section-title" id="contact-title">Let&rsquo;s Connect</h2>
+            <span class="section-index" data-i18n="idx_contact">07 / CONTACT</span>
+            <h2 class="section-title" id="contact-title" data-i18n="contact_title">Let&rsquo;s Connect</h2>
             <p class="section-subtitle">
-              Open for networking, internship follow-ups, technical collaboration, and opportunities in telecommunication and network engineering.
+              <span data-i18n="contact_sub">Open for networking, internship follow-ups, technical collaboration, and opportunities in telecommunication and network engineering.</span>
             </p>
           </header>
 
@@ -1268,14 +1278,14 @@
               </p>
               <div class="contact-actions">
                 <a href="mailto:salwaaw11@gmail.com" class="btn btn-light btn-sm">
-                  <span>Send Email</span>
+                  <span data-i18n="contact_send_email">Send Email</span>
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                     <line x1="7" y1="17" x2="17" y2="7"/>
                     <polyline points="7 7 17 7 17 17"/>
                   </svg>
                 </a>
                 <button type="button" class="btn btn-ghost-light btn-sm" id="copyEmailBtn" data-copy="salwaaw11@gmail.com">
-                  Copy Address
+                  <span data-i18n="contact_copy">Copy Address</span>
                 </button>
               </div>
             </div>
@@ -1306,7 +1316,7 @@
                   rel="noopener noreferrer"
                   class="btn btn-light btn-sm"
                 >
-                  <span>LinkedIn Profile</span>
+                  <span data-i18n="linkedin_btn">LinkedIn Profile</span>
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                     <line x1="7" y1="17" x2="17" y2="7"/>
                     <polyline points="7 7 17 7 17 17"/>
@@ -1339,7 +1349,7 @@
                   rel="noopener noreferrer"
                   class="btn btn-light btn-sm"
                 >
-                  <span>GitHub Profile</span>
+                  <span data-i18n="github_btn">GitHub Profile</span>
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                     <line x1="7" y1="17" x2="17" y2="7"/>
                     <polyline points="7 7 17 7 17 17"/>
@@ -1379,17 +1389,17 @@
     <div class="container footer-inner">
       <div class="footer-identity">
         <p class="footer-name">Salwa Anindya Wahono</p>
-        <p class="footer-meta">D4 in Telecommunication Engineering &mdash; Politeknik Negeri Semarang</p>
+        <p class="footer-meta" data-i18n="footer_meta">D4 in Telecommunication Engineering &mdash; Politeknik Negeri Semarang</p>
       </div>
       <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
+        <a href="#home" data-i18n="nav_home">Home</a>
+        <a href="#education" data-i18n="nav_edu">Education</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#experience" data-i18n="nav_exp">Experience</a>
 
-        <a href="#certifications">Certifications &amp; Training</a>
-        <a href="#contact">Contact</a>
+        <a href="#certifications" data-i18n="nav_cert">Certifications &amp; Training</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
       </div>
       <p class="footer-copy">&copy; <span id="currentYear"></span> Salwa Anindya Wahono. All rights reserved.</p>
     </div>

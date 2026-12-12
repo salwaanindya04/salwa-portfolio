@@ -984,3 +984,305 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "ArrowRight") stepGallery(1);
   });
 })();
+
+
+/* --------------------------------------------------------------------------
+   13. Bilingual Language Switcher (English / Bahasa Indonesia)
+   -------------------------------------------------------------------------- */
+(function () {
+  const translations = {
+    en: {
+      nav_home: "Home",
+      nav_edu: "Education",
+      nav_skills: "Skills",
+      nav_projects: "Projects",
+      nav_exp: "Experience",
+      nav_cert: "Certifications & Training",
+      nav_contact: "Contact",
+
+      hero_greeting: "Hello, welcome to my digital portfolio. Explore my background, projects, and experience in telecommunication and network engineering.",
+      idx_about: "01 / ABOUT ME",
+      hero_role: "D4 in Telecommunication Engineering • Politeknik Negeri Semarang",
+      hero_pill_1: "Telecommunication Systems",
+      hero_pill_2: "Computer Networking",
+      hero_pill_3: "Optical Fiber & Operations",
+      hero_bio_1: "Hello!! I am <strong>Salwa Anindya Wahono</strong>, a seventh-semester Applied Bachelor (D4) student in Telecommunication Engineering within the Department of Electrical Engineering at Politeknik Negeri Semarang, with a focus on telecommunications systems, computer networking, and network infrastructure.",
+      hero_bio_2: "Through academic projects, campus organizational involvement, and industry internship experience, I have built hands-on familiarity with network operations, monitoring, and troubleshooting, and I am committed to advancing my technical expertise to help deliver reliable and efficient network systems.",
+      hero_cta: "Explore My Portfolio",
+
+      idx_edu: "02 / EDUCATION",
+      edu_title: "Academic Background",
+      edu_sub: "Academic background in telecommunication engineering and science.",
+      edu_d4_badge: "Applied Bachelor • D4",
+      edu_d4_deg: "D4 in Telecommunication Engineering • Department of Electrical Engineering",
+      edu_hs_badge: "High School",
+      edu_hs_deg: "Science (IPA)",
+
+      idx_skills: "03 / SKILLS & TOOLS",
+      skills_title: "Capabilities, Competencies & Tools",
+      skills_sub: "Categorized technical proficiencies, software & hardware tools, interpersonal strengths, and language skills supporting telecommunication engineering work.",
+      tech_title: "Technical Skills",
+      tech_cat_a: "Network Operations & Infrastructure",
+      tech_cat_b: "Devices, Protocols & Tools",
+      tech_cat_c: "Productivity & Documentation",
+      tools_title: "Tools",
+      tools_intro: "Software, platforms, networking equipment, and technical tools used and practiced across academic labs and internship operations.",
+      tools_cat_a: "Networking & Network Operations",
+      tools_cat_b: "Telecommunication & Network Planning",
+      tools_cat_c: "Programming & Development",
+
+      soft_title: "Soft Skills",
+      soft_1_name: "Communication",
+      soft_1_desc: "Clear and structured communication across technical teams and stakeholders.",
+      soft_2_name: "Teamwork",
+      soft_2_desc: "Collaborative coordination across cross-functional projects and team environments.",
+      soft_3_name: "Problem Solving",
+      soft_3_desc: "Analytical root-cause identification and systematic issue resolution.",
+      soft_4_name: "Time Management",
+      soft_4_desc: "Effective prioritization and reliable execution across concurrent responsibilities.",
+
+      lang_title: "Languages",
+      lang_1_desc: "Native proficiency for professional, academic, and technical communication.",
+      lang_2_name: "English",
+      lang_2_desc: "Working proficiency for technical documentation, engineering workflows, and collaboration.",
+
+      idx_projects: "04 / PROJECTS",
+      proj_title: "Academic & Technical Projects",
+      proj_sub: "Applied engineering projects developed during university coursework.",
+      doc_label: "DOCUMENTATION",
+
+      p1_badge: "Academic Project • IoT",
+      p1_org: "IoT-Based Early Fire Detection System",
+      p1_desc: "Cyber Flare is an IoT-based early fire detection system using a Flame Sensor and ESP32. The system detects fire, automatically activates a buzzer as an alarm, and captures photos when fire is detected. Real-time conditions can be monitored through a web server with real-time camera monitoring and remote access powered by ngrok.",
+      p1_view_all: "View all 3 photos",
+
+      p2_badge: "Academic Project • RF & Antenna",
+      p2_role: "900 MHz Rectangular Microstrip Patch Antenna for LoRa",
+      p2_desc: "Designed and developed a 900 MHz rectangular microstrip patch antenna for LoRa communication, covering CST Studio Suite simulation, PCB etching and soldering, and testing with a Vector Network Analyzer (VNA) and Spectrum Analyzer.",
+      p2_view_all: "View all 6 photos",
+
+      p3_badge: "Academic Project • Network Planning",
+      p3_role: "Building Network Design & Cost Estimation (RAB)",
+      p3_desc: "Designed an Extended Star LAN architecture across two library floors and an office building using Cisco Packet Tracer, implementing 5 segmented VLANs (VLAN 10–50), centralized DHCP, and fiber-optic backbone links. Conducted room-level device analysis, connectivity testing, and infrastructure Cost Estimation (RAB).",
+      p3_view_all: "View all 2 photos",
+
+      p4_badge: "Final Year Project • On-Going",
+      p4_role: "Real-Time Fiber Optic Link Health Monitoring System",
+      p4_org: "SFP+ DOM Telemetry on Ruckus ICX Switches with AI-Assisted Analysis",
+      p4_desc: "Currently developing a real-time fiber optic link health monitoring system utilizing SFP+ Digital Optical Monitoring (DOM) telemetry (TX/RX optical power, temperature, and laser bias current) polled from Ruckus ICX switches via SNMP, stored in InfluxDB, and visualized in Grafana. Planned integration includes AI-driven trend analysis and automated diagnostic recommendations on the dashboard for proactive fault prevention.",
+      p4_status: "Documentation not yet available — project still in progress",
+
+      idx_exp: "05 / EXPERIENCE",
+      exp_title: "Internship & Organizational Experience",
+      exp_sub: "Hands-on industry internship in network operations and active involvement in campus organization.",
+      exp_intern_badge: "Internship",
+      exp_intern_role: "Network Operations Intern",
+      exp_intern_desc: "Supported field and operations teams in FTTH asset management, railway station equipment migrations, and MPLS network monitoring and troubleshooting.",
+      exp_i_1: "Managed and validated FTTH network assets, including coordinates, asset identification, naming standards, and network documentation.",
+      exp_i_2: "Processed and mapped Fiber Optic and FTTH assets and routes, validating data against KMZ files and network topology.",
+      exp_i_3: "Performed on-site network operations across multiple railway stations, including CRS and Huawei equipment migration, SFP installation and activation, Nokia MPLS router activation, core and port validation, and Viberlink migration.",
+      exp_i_4: "Monitored and troubleshot Huawei and Nokia MPLS networks, verifying interfaces, VLANs, MAC addresses, ARP tables, and connectivity.",
+      exp_i_5: "Configured CRS/CRS326 devices and performed network acquisition, device validation, and troubleshooting.",
+      exp_intern_view_all: "View all 9 photos",
+
+      exp_org_badge: "Organization",
+      exp_org_role: "Staff of Public Relations",
+      exp_org_desc: "Coordinated internal communications, digital media outreach, and event leadership across student club initiatives and campus competitions.",
+      exp_o_1: "Handled internal communications and official correspondence, contributing to more than 10 PECC activities.",
+      exp_o_2: "Managed PECC's Instagram and promotional materials, including content planning, copywriting, and promotional design.",
+      exp_o_3: "Served as Head of Publication and Documentation (PDD) for internal events.",
+      exp_o_4: "Served as Vice Chief Organizer for the Hection 12.0 Head Committee Election and English Internal Competition 2024.",
+      exp_o_5: "Led Internal Public Relations for the PECC Anniversary and Charity Event, coordinating committees, communications, and documentation.",
+      exp_org_view_all: "View all 5 photos",
+
+      idx_cert: "06 / CERTIFICATIONS & TRAINING",
+      cert_title: "Certifications & Training",
+      cert_sub: "Verified industry internship credentials and networking certifications organized by category.",
+      cert_tab_acad: "Academic",
+      cert_tab_intern: "Internship",
+      cert_tab_org: "Organization",
+      cert_intern_title: "Certificate of Internship",
+      cert_intern_role: "Position: Inventory Management Support",
+      cert_intern_date: "2 February – 31 July 2026",
+      cert_org_title: "Certificate of Organization",
+      cert_org_role: "Position: Staff of Public Relation Department",
+      cert_org_date: "2024/2025 Term",
+      view_cert: "View Certificate",
+
+      idx_contact: "07 / CONTACT",
+      contact_title: "Let’s Connect",
+      contact_sub: "Open for networking, internship follow-ups, technical collaboration, and opportunities in telecommunication and network engineering.",
+      contact_send_email: "Send Email",
+      contact_copy: "Copy Address",
+      linkedin_btn: "LinkedIn Profile",
+      github_btn: "GitHub Profile",
+      footer_meta: "D4 in Telecommunication Engineering — Politeknik Negeri Semarang",
+    },
+    id: {
+      nav_home: "Beranda",
+      nav_edu: "Pendidikan",
+      nav_skills: "Keahlian",
+      nav_projects: "Proyek",
+      nav_exp: "Pengalaman",
+      nav_cert: "Sertifikasi & Pelatihan",
+      nav_contact: "Kontak",
+
+      hero_greeting: "Halo, selamat datang di portofolio digital saya. Jelajahi latar belakang, proyek, serta pengalaman saya di bidang teknik telekomunikasi dan jaringan.",
+      idx_about: "01 / TENTANG SAYA",
+      hero_role: "D4 Teknik Telekomunikasi • Politeknik Negeri Semarang",
+      hero_pill_1: "Sistem Telekomunikasi",
+      hero_pill_2: "Jaringan Komputer",
+      hero_pill_3: "Serat Optik & Operasional",
+      hero_bio_1: "Halo!! Saya <strong>Salwa Anindya Wahono</strong>, mahasiswa semester tujuh program Sarjana Terapan (D4) Teknik Telekomunikasi di Jurusan Teknik Elektro, Politeknik Negeri Semarang, dengan minat dan fokus pada sistem telekomunikasi, jaringan komputer, serta infrastruktur jaringan.",
+      hero_bio_2: "Melalui proyek akademik, keterlibatan organisasi kampus, dan pengalaman magang industri, saya terbiasa menangani operasional jaringan, pemantauan (monitoring), serta pemecahan masalah (troubleshooting), dan berkomitmen untuk terus mengembangkan kompetensi teknis guna mendukung sistem jaringan yang andal dan efisien.",
+      hero_cta: "Jelajahi Portofolio Saya",
+
+      idx_edu: "02 / PENDIDIKAN",
+      edu_title: "Latar Belakang Pendidikan",
+      edu_sub: "Riwayat pendidikan di bidang teknik telekomunikasi dan ilmu pengetahuan alam.",
+      edu_d4_badge: "Sarjana Terapan • D4",
+      edu_d4_deg: "D4 Teknik Telekomunikasi • Jurusan Teknik Elektro",
+      edu_hs_badge: "SMA",
+      edu_hs_deg: "Ilmu Pengetahuan Alam (IPA)",
+
+      idx_skills: "03 / KEAHLIAN & PERANGKAT",
+      skills_title: "Kapabilitas, Kompetensi & Perangkat",
+      skills_sub: "Pengelompokan keahlian teknis, perangkat lunak & perangkat keras, kemampuan interpersonal, serta bahasa yang mendukung pekerjaan teknik telekomunikasi.",
+      tech_title: "Keahlian Teknis",
+      tech_cat_a: "Operasional & Infrastruktur Jaringan",
+      tech_cat_b: "Perangkat, Protokol & Alat",
+      tech_cat_c: "Produktivitas & Dokumentasi",
+      tools_title: "Perangkat & Tools",
+      tools_intro: "Perangkat lunak, platform, perangkat jaringan, dan alat teknis yang digunakan selama praktikum akademik maupun operasional magang.",
+      tools_cat_a: "Jaringan & Operasional Jaringan",
+      tools_cat_b: "Perencanaan Telekomunikasi & Jaringan",
+      tools_cat_c: "Pemrograman & Pengembangan",
+
+      soft_title: "Soft Skills",
+      soft_1_name: "Komunikasi",
+      soft_1_desc: "Komunikasi yang jelas dan terstruktur bersama tim teknis maupun pemangku kepentingan.",
+      soft_2_name: "Kerja Sama Tim",
+      soft_2_desc: "Koordinasi kolaboratif lintas tim dalam proyek maupun lingkungan kerja.",
+      soft_3_name: "Pemecahan Masalah",
+      soft_3_desc: "Identifikasi akar masalah secara analitis dan penyelesaian kendala secara sistematis.",
+      soft_4_name: "Manajemen Waktu",
+      soft_4_desc: "Penentuan prioritas yang efektif dan eksekusi tugas yang andal di berbagai tanggung jawab.",
+
+      lang_title: "Bahasa",
+      lang_1_desc: "Penutur asli untuk komunikasi profesional, akademik, dan teknis.",
+      lang_2_name: "Bahasa Inggris",
+      lang_2_desc: "Kemampuan kerja aktif untuk dokumentasi teknis, alur kerja teknik, dan kolaborasi.",
+
+      idx_projects: "04 / PROYEK",
+      proj_title: "Proyek Akademik & Teknis",
+      proj_sub: "Proyek teknik terapan yang dikembangkan selama perkuliahan.",
+      doc_label: "DOKUMENTASI",
+
+      p1_badge: "Proyek Akademik • IoT",
+      p1_org: "Sistem Deteksi Kebakaran Dini Berbasis IoT",
+      p1_desc: "Cyber Flare adalah sistem deteksi kebakaran dini berbasis IoT menggunakan Flame Sensor dan ESP32. Sistem ini mendeteksi api, mengaktifkan buzzer sebagai alarm secara otomatis, dan mengambil foto saat api terdeteksi. Kondisi real-time dapat dipantau melalui web server dengan pemantauan kamera langsung dan akses jarak jauh menggunakan ngrok.",
+      p1_view_all: "Lihat semua 3 foto",
+
+      p2_badge: "Proyek Akademik • RF & Antena",
+      p2_role: "Antena Mikrostrip Patch Persegi Panjang 900 MHz untuk LoRa",
+      p2_desc: "Merancang dan membuat antena mikrostrip patch persegi panjang 900 MHz untuk komunikasi LoRa, mencakup simulasi di CST Studio Suite, proses etching PCB dan soldering, serta pengujian menggunakan Vector Network Analyzer (VNA) dan Spectrum Analyzer.",
+      p2_view_all: "Lihat semua 6 foto",
+
+      p3_badge: "Proyek Akademik • Perencanaan Jaringan",
+      p3_role: "Perancangan Jaringan Gedung & Estimasi Biaya (RAB)",
+      p3_desc: "Merancang arsitektur jaringan LAN Extended Star untuk gedung perkantoran dan dua lantai perpustakaan menggunakan Cisco Packet Tracer, dengan 5 segmentasi VLAN (VLAN 10–50), DHCP terpusat, dan backbone serat optik. Dilengkapi analisis perangkat tiap ruangan, uji konektivitas, serta penyusunan Rencana Anggaran Biaya (RAB) infrastruktur.",
+      p3_view_all: "Lihat semua 2 foto",
+
+      p4_badge: "Tugas Akhir • Sedang Berjalan",
+      p4_role: "Sistem Monitoring Kesehatan Link Fiber Optik Real-Time",
+      p4_org: "Telemetri SFP+ DOM pada Switch Ruckus ICX dengan Analisis Berbasis AI",
+      p4_desc: "Sedang mengembangkan sistem pemantauan kesehatan link serat optik secara real-time menggunakan data telemetri Digital Optical Monitoring (DOM) SFP+ (daya optik TX/RX, suhu, dan arus bias laser) yang diambil dari switch Ruckus ICX melalui SNMP, disimpan di InfluxDB, dan divisualisasikan di Grafana. Rencana pengembangan mencakup integrasi analisis tren berbasis AI dan rekomendasi diagnostik otomatis pada dashboard untuk pencegahan gangguan secara proaktif.",
+      p4_status: "Dokumentasi belum tersedia — proyek masih dalam proses pengerjaan",
+
+      idx_exp: "05 / PENGALAMAN",
+      exp_title: "Pengalaman Magang & Organisasi",
+      exp_sub: "Pengalaman magang industri di bidang operasional jaringan serta keaktifan di organisasi kampus.",
+      exp_intern_badge: "Magang",
+      exp_intern_role: "Network Operations Intern",
+      exp_intern_desc: "Mendukung tim lapangan dan operasional dalam pengelolaan aset FTTH, migrasi perangkat di stasiun kereta api, serta pemantauan dan troubleshooting jaringan MPLS.",
+      exp_i_1: "Mengelola dan memvalidasi aset jaringan FTTH, meliputi koordinat, identifikasi aset, standar penamaan, dan dokumentasi jaringan.",
+      exp_i_2: "Mengolah dan memetakan aset serta jalur Fiber Optic dan FTTH dengan memvalidasi data terhadap file KMZ dan topologi jaringan.",
+      exp_i_3: "Melakukan operasional jaringan langsung di beberapa stasiun kereta api, termasuk migrasi perangkat CRS dan Huawei, pemasangan serta aktivasi SFP, aktivasi router MPLS Nokia, validasi core dan port, serta migrasi Viberlink.",
+      exp_i_4: "Memantau dan menangani gangguan jaringan MPLS Huawei dan Nokia dengan memeriksa interface, VLAN, alamat MAC, tabel ARP, dan konektivitas.",
+      exp_i_5: "Mengonfigurasi perangkat CRS/CRS326 serta melakukan akuisisi jaringan, validasi perangkat, dan troubleshooting.",
+      exp_intern_view_all: "Lihat semua 9 foto",
+
+      exp_org_badge: "Organisasi",
+      exp_org_role: "Staff of Public Relations",
+      exp_org_desc: "Mengkoordinasikan komunikasi internal, publikasi media digital, dan kepanitiaan acara dalam berbagai kegiatan UKM dan kompetisi kampus.",
+      exp_o_1: "Menangani komunikasi internal dan surat-menyurat resmi, serta berkontribusi pada lebih dari 10 kegiatan PECC.",
+      exp_o_2: "Mengelola akun Instagram dan materi promosi PECC, termasuk perencanaan konten, copywriting, dan desain publikasi.",
+      exp_o_3: "Menjabat sebagai Kepala Divisi Publikasi dan Dokumentasi (PDD) untuk kegiatan internal.",
+      exp_o_4: "Menjabat sebagai Wakil Ketua Pelaksana pada pemilihan ketua panitia Hection 12.0 dan English Internal Competition 2024.",
+      exp_o_5: "Memimpin Humas Internal untuk acara PECC Anniversary and Charity Event, mengkoordinasikan panitia, komunikasi, dan dokumentasi.",
+      exp_org_view_all: "Lihat semua 5 foto",
+
+      idx_cert: "06 / SERTIFIKASI & PELATIHAN",
+      cert_title: "Sertifikasi & Pelatihan",
+      cert_sub: "Sertifikat magang industri dan sertifikasi jaringan terverifikasi berdasarkan kategori.",
+      cert_tab_acad: "Akademik",
+      cert_tab_intern: "Magang",
+      cert_tab_org: "Organisasi",
+      cert_intern_title: "Sertifikat Magang",
+      cert_intern_role: "Posisi: Inventory Management Support",
+      cert_intern_date: "2 Februari – 31 Juli 2026",
+      cert_org_title: "Sertifikat Organisasi",
+      cert_org_role: "Jabatan: Staf Departemen Public Relation",
+      cert_org_date: "Periode 2024/2025",
+      view_cert: "Lihat Sertifikat",
+
+      idx_contact: "07 / KONTAK",
+      contact_title: "Mari Terhubung",
+      contact_sub: "Terbuka untuk membangun relasi, tindak lanjut magang, kolaborasi teknis, maupun peluang di bidang teknik telekomunikasi dan jaringan.",
+      contact_send_email: "Kirim Email",
+      contact_copy: "Salin Alamat",
+      linkedin_btn: "Profil LinkedIn",
+      github_btn: "Profil GitHub",
+      footer_meta: "D4 Teknik Telekomunikasi — Politeknik Negeri Semarang",
+    },
+  };
+
+  function applyLanguage(lang) {
+    const dict = translations[lang] || translations.en;
+    document.documentElement.lang = lang;
+
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (!(key in dict)) return;
+      if (key === "hero_bio_1") {
+        el.innerHTML = dict[key];
+      } else {
+        el.textContent = dict[key].replace(/\*monitoring\*/g, "monitoring").replace(/\*troubleshooting\*/g, "troubleshooting");
+      }
+    });
+
+    document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+      const active = btn.getAttribute("data-lang-btn") === lang;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+
+    try {
+      window.localStorage.setItem("salwa_portfolio_lang", lang);
+    } catch (_) {}
+  }
+
+  document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const lang = btn.getAttribute("data-lang-btn") || "en";
+      applyLanguage(lang);
+    });
+  });
+
+  let savedLang = "en";
+  try {
+    const stored = window.localStorage.getItem("salwa_portfolio_lang");
+    if (stored === "en" || stored === "id") savedLang = stored;
+  } catch (_) {}
+  applyLanguage(savedLang);
+})();
