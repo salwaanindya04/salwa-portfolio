@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salwa Anindya Wahono — Telecommunication Engineering Portfolio</title>
+  <meta name="description" content="Personal Digital CV and Portfolio of Salwa Anindya Wahono, D4 in Telecommunication Engineering student at the Department of Electrical Engineering, Politeknik Negeri Semarang.">
+  <meta name="author" content="Salwa Anindya Wahono">
+  <meta name="theme-color" content="#2a0845">
+
+  <!-- Open Graph / Basic SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Salwa Anindya Wahono — Personal Digital CV">
+  <meta property="og:description" content="D4 in Telecommunication Engineering student at Politeknik Negeri Semarang focusing on FTTH, FWA, MPLS, Network Monitoring, and Network Infrastructure.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Progressive Enhancement Flag (keeps content visible if JS is disabled) -->
+  <script>document.documentElement.classList.add("js-enabled");</script>
+
+  <!-- Modern Typography (with system fallbacks in style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Full-Page Fiber Optic Node Network Background -->
+  <canvas id="fiberOpticBg" class="fiber-optic-bg" aria-hidden="true"></canvas>
+
+  <!-- Accessibility Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header & Responsive Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Salwa Anindya Wahono Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M5 20a7 7 0 0 1 14 0"/>
+          </svg>
+        </span>
+        <span class="brand-name">Salwa Anindya Wahono</span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+
+          <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications &amp; Training</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+
+      </nav>
+
+      <div class="header-actions">
+
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HOME / PERSONAL PROFILE -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-ambient" aria-hidden="true">
+        <span class="ambient-orb ambient-orb-primary"></span>
+        <span class="ambient-orb ambient-orb-secondary"></span>
+      </div>
+
+      <div class="container hero-grid section-bubble">
+        <div class="hero-content">
+          <span class="section-index hero-enter" style="--enter-delay: 40ms;">01 / ABOUT ME</span>
+
+          <h1 class="hero-title hero-enter" id="hero-title" style="--enter-delay: 110ms;">Salwa Anindya Wahono</h1>
+
+          <div class="hero-bio hero-enter" style="--enter-delay: 180ms;">
+            <p class="hero-description">
+              I am <strong>Salwa Anindya Wahono</strong>, a seventh-semester Applied Bachelor (D4) student in Telecommunication Engineering within the Department of Electrical Engineering at Politeknik Negeri Semarang, with a focus on telecommunications systems, computer networking, and network infrastructure.
+            </p>
+            <p class="hero-description">
+              Through academic projects, campus organizational involvement, and industry internship experience, I have built hands-on familiarity with network operations, monitoring, and troubleshooting, and I am committed to advancing my technical expertise to help deliver reliable and efficient network systems.
+            </p>
+          </div>
+
+          <div class="hero-actions hero-enter" style="--enter-delay: 300ms;">
+            <a href="#education" class="btn btn-primary" id="explorePortfolioBtn">
+              <span>Explore My Portfolio</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+
+          </div>
+
+
+        </div>
+
+        <div class="hero-visual hero-enter" style="--enter-delay: 200ms;">
+          <figure class="profile-frame">
+            <img
+              src="assets/profile-salwa.jpeg"
+              alt="Portrait of Salwa Anindya Wahono"
+              width="480"
+              height="560"
+              class="profile-image"
+              draggable="false"
+            >
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="section-decorative-dot" aria-hidden="true"></div>
+      <div class="container section-bubble">
+        <header class="section-header reveal">
+          <span class="section-index">02 / EDUCATION</span>
+          <h2 class="section-title" id="education-title">Academic Background</h2>
+          <p class="section-subtitle">Academic background in telecommunication engineering and science.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <span class="badge badge-pink">Applied Bachelor &bull; D4</span>
+              </div>
+              <h3 class="timeline-title">Politeknik Negeri Semarang</h3>
+              <p class="timeline-degree">D4 in Telecommunication Engineering &bull; Department of Electrical Engineering</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-delay="100">
+            <div class="timeline-marker timeline-marker-muted" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <span class="badge badge-muted">High School</span>
+              </div>
+              <h3 class="timeline-title">SMA Islam Sultan Agung 1 Semarang</h3>
+              <p class="timeline-degree">Science (IPA)</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS & TOOLS -->
+    <section class="section section-tinted" id="skills" aria-labelledby="skills-title">
+      <div class="container section-bubble">
+        <header class="section-header reveal">
+          <span class="section-index">03 / SKILLS &amp; TOOLS</span>
+          <h2 class="section-title" id="skills-title">Capabilities, Competencies &amp; Tools</h2>
+          <p class="section-subtitle">Categorized technical proficiencies, software &amp; hardware tools, interpersonal strengths, and language skills supporting telecommunication engineering work.</p>
+        </header>
+
+        <div class="skills-layout">
+          <!-- Technical Skills -->
+          <div class="skills-group reveal">
+            <div class="skills-group-header">
+              <h3 class="skills-group-title">Technical Skills</h3>
+            </div>
+
+            <div class="tools-categories">
+              <!-- A. Network Operations & Infrastructure -->
+              <article class="tool-category-card card reveal" data-delay="40">
+                <div class="tool-category-head">
+                  <span class="tool-category-index">A</span>
+                  <h4 class="tool-category-title">Network Operations &amp; Infrastructure</h4>
+                </div>
+                <ul class="tool-tag-grid">
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M3 12h4l3-7 4 14 3-7h4"/>
+                    </svg>
+                    <span>Network Monitoring</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <circle cx="11" cy="11" r="7"/>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                    <span>Network Troubleshooting</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <circle cx="5" cy="12" r="2.5"/>
+                      <circle cx="19" cy="6" r="2.5"/>
+                      <circle cx="19" cy="18" r="2.5"/>
+                      <path d="M7.5 11.2L16.5 6.8M7.5 12.8L16.5 17.2"/>
+                    </svg>
+                    <span>FTTH</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M12 20v-6"/>
+                      <path d="M8.5 10.5a5 5 0 0 1 7 0"/>
+                      <path d="M5 7a10 10 0 0 1 14 0"/>
+                    </svg>
+                    <span>FWA</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="4" width="6" height="6" rx="1"/>
+                      <rect x="15" y="4" width="6" height="6" rx="1"/>
+                      <rect x="9" y="14" width="6" height="6" rx="1"/>
+                      <path d="M9 7h6M6 10l3 4M18 10l-3 4"/>
+                    </svg>
+                    <span>MPLS</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    <span>Asset &amp; Topology Mapping</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- B. Devices, Protocols & Tools -->
+              <article class="tool-category-card card reveal" data-delay="90">
+                <div class="tool-category-head">
+                  <span class="tool-category-index">B</span>
+                  <h4 class="tool-category-title">Devices, Protocols &amp; Tools</h4>
+                </div>
+                <ul class="tool-tag-grid">
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="7" width="18" height="10" rx="2"/>
+                      <circle cx="7.5" cy="12" r="1"/>
+                      <circle cx="11.5" cy="12" r="1"/>
+                      <line x1="15" y1="12" x2="18" y2="12"/>
+                    </svg>
+                    <span>Huawei &amp; Nokia</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="2" y="6" width="20" height="5" rx="1"/>
+                      <rect x="2" y="13" width="20" height="5" rx="1"/>
+                    </svg>
+                    <span>CRS/CRS326</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="4" width="18" height="16" rx="2"/>
+                      <polyline points="7 10 10 13 7 16"/>
+                      <line x1="12" y1="16" x2="17" y2="16"/>
+                    </svg>
+                    <span>SecureCRT</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="4" width="18" height="6" rx="1.5"/>
+                      <rect x="3" y="14" width="18" height="6" rx="1.5"/>
+                      <path d="M8 10v4M16 10v4"/>
+                    </svg>
+                    <span>VLAN &amp; DHCP</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="6" y="6" width="12" height="12" rx="2"/>
+                      <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+                    </svg>
+                    <span>ESP32 &amp; IoT</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M3 17l4-8 4 5 4-9 4 12"/>
+                    </svg>
+                    <span>VNA &amp; Spectrum Analyzer</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="4" width="18" height="6" rx="1.5"/>
+                      <rect x="3" y="14" width="18" height="6" rx="1.5"/>
+                      <circle cx="7" cy="7" r="0.9"/>
+                      <circle cx="7" cy="17" r="0.9"/>
+                    </svg>
+                    <span>Proxmox</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- C. Productivity & Documentation -->
+              <article class="tool-category-card card reveal" data-delay="140">
+                <div class="tool-category-head">
+                  <span class="tool-category-index">C</span>
+                  <h4 class="tool-category-title">Productivity &amp; Documentation</h4>
+                </div>
+                <ul class="tool-tag-grid">
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="3" width="18" height="18" rx="2"/>
+                      <line x1="3" y1="9" x2="21" y2="9"/>
+                      <line x1="3" y1="15" x2="21" y2="15"/>
+                      <line x1="9" y1="3" x2="9" y2="21"/>
+                    </svg>
+                    <span>Microsoft Excel</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                      <polyline points="14 2 14 8 20 8"/>
+                      <line x1="8" y1="13" x2="16" y2="13"/>
+                      <line x1="8" y1="17" x2="14" y2="17"/>
+                    </svg>
+                    <span>Microsoft Office</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                    <span>Cost Estimation (RAB)</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M9 11l3 3L22 4"/>
+                      <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                    </svg>
+                    <span>Technical Reporting</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="4" width="18" height="16" rx="2"/>
+                      <line x1="9" y1="4" x2="9" y2="20"/>
+                    </svg>
+                    <span>VS Code</span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Tools & Software -->
+          <div class="skills-group reveal" id="tools" data-delay="60">
+            <div class="skills-group-header">
+              <h3 class="skills-group-title">Tools</h3>
+            </div>
+            <p class="tools-intro">Software, platforms, networking equipment, and technical tools used and practiced across academic labs and internship operations.</p>
+
+            <div class="tools-categories">
+              <!-- A. Networking & Network Operations -->
+              <article class="tool-category-card card reveal" data-delay="40">
+                <div class="tool-category-head">
+                  <span class="tool-category-index">A</span>
+                  <h4 class="tool-category-title">Networking &amp; Network Operations</h4>
+                </div>
+                <ul class="tool-tag-grid">
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="2" y="7" width="20" height="10" rx="2"/>
+                      <circle cx="7" cy="12" r="1"/>
+                      <circle cx="12" cy="12" r="1"/>
+                      <line x1="16" y1="12" x2="19" y2="12"/>
+                    </svg>
+                    <span>Cisco Packet Tracer</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9"/>
+                      <path d="M12 3v18M3 12h18"/>
+                    </svg>
+                    <span>MikroTik RouterOS</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="2" y="6" width="20" height="5" rx="1"/>
+                      <rect x="2" y="13" width="20" height="5" rx="1"/>
+                    </svg>
+                    <span>MikroTik CRS/CRS326</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="4" width="18" height="16" rx="2"/>
+                      <polyline points="7 10 10 13 7 16"/>
+                      <line x1="12" y1="16" x2="17" y2="16"/>
+                    </svg>
+                    <span>SecureCRT</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="3" width="18" height="18" rx="2"/>
+                      <line x1="3" y1="9" x2="21" y2="9"/>
+                      <line x1="9" y1="3" x2="9" y2="21"/>
+                    </svg>
+                    <span>Microsoft Excel</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    <span>Google Earth</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="4" width="18" height="6" rx="1.5"/>
+                      <rect x="3" y="14" width="18" height="6" rx="1.5"/>
+                      <circle cx="7" cy="7" r="0.9"/>
+                      <circle cx="7" cy="17" r="0.9"/>
+                    </svg>
+                    <span>Proxmox</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- B. Telecommunication & Network Planning -->
+              <article class="tool-category-card card reveal" data-delay="90">
+                <div class="tool-category-head">
+                  <span class="tool-category-index">B</span>
+                  <h4 class="tool-category-title">Telecommunication &amp; Network Planning</h4>
+                </div>
+                <ul class="tool-tag-grid">
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M12 20v-6"/>
+                      <path d="M8.5 10.5a5 5 0 0 1 7 0"/>
+                      <path d="M5 7a10 10 0 0 1 14 0"/>
+                    </svg>
+                    <span>Atoll</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <circle cx="6" cy="12" r="3"/>
+                      <circle cx="18" cy="12" r="3"/>
+                      <line x1="9" y1="12" x2="15" y2="12"/>
+                    </svg>
+                    <span>OptiSystem</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M3 12h4l3-7 4 14 3-7h4"/>
+                    </svg>
+                    <span>OTDR</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <circle cx="12" cy="12" r="4"/>
+                      <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3"/>
+                    </svg>
+                    <span>Optical Light Source (OLS)</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M12 14l4-4"/>
+                      <path d="M3.34 19a10 10 0 1 1 17.32 0"/>
+                    </svg>
+                    <span>Optical Power Meter (OPM)</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M4 12h7M13 12h7"/>
+                      <rect x="9" y="8" width="6" height="8" rx="1"/>
+                    </svg>
+                    <span>Fiber Optic Splicer</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- C. Programming & Development -->
+              <article class="tool-category-card card reveal" data-delay="140">
+                <div class="tool-category-head">
+                  <span class="tool-category-index">C</span>
+                  <h4 class="tool-category-title">Programming &amp; Development</h4>
+                </div>
+                <ul class="tool-tag-grid">
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <polyline points="16 18 22 12 16 6"/>
+                      <polyline points="8 6 2 12 8 18"/>
+                    </svg>
+                    <span>Python</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="4" width="18" height="16" rx="2"/>
+                      <line x1="9" y1="4" x2="9" y2="20"/>
+                    </svg>
+                    <span>Visual Studio Code</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                    </svg>
+                    <span>Jupyter Notebook</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <circle cx="12" cy="12" r="8"/>
+                      <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                    <span>Ubuntu</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                      <polyline points="14 2 14 8 20 8"/>
+                    </svg>
+                    <span>PHP</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                      <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                      <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                    </svg>
+                    <span>MySQL</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="4" y="4" width="16" height="16" rx="2"/>
+                      <path d="M9 9h6v6H9z"/>
+                    </svg>
+                    <span>Proteus</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M4 12h4l2-4 4 8 2-4h4"/>
+                    </svg>
+                    <span>SimulIDE</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="6" y="6" width="12" height="12" rx="2"/>
+                      <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+                    </svg>
+                    <span>Arduino</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <circle cx="6" cy="7" r="2.5"/>
+                      <circle cx="18" cy="7" r="2.5"/>
+                      <circle cx="12" cy="17" r="2.5"/>
+                      <path d="M8.2 8.2L10.8 14.8M15.8 8.2L13.2 14.8"/>
+                    </svg>
+                    <span>Node-RED</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <rect x="3" y="5" width="18" height="14" rx="2"/>
+                      <path d="M7 9h4M7 13h10M15 9h2"/>
+                    </svg>
+                    <span>EasyEDA</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <polygon points="12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5 12 3"/>
+                      <polyline points="4 7.5 12 12 20 7.5"/>
+                      <line x1="12" y1="12" x2="12" y2="21"/>
+                    </svg>
+                    <span>Onshape</span>
+                  </li>
+                  <li class="tool-pill">
+                    <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <circle cx="12" cy="12" r="8"/>
+                      <circle cx="15" cy="9" r="2.2"/>
+                      <circle cx="9" cy="15" r="1.5"/>
+                    </svg>
+                    <span>Octave</span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="skills-group reveal" data-delay="100">
+            <div class="skills-group-header">
+              <h3 class="skills-group-title">Soft Skills</h3>
+            </div>
+
+            <div class="skills-grid">
+              <article class="skill-card card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                  </svg>
+                </div>
+                <h4 class="skill-name">Communication</h4>
+                <p class="skill-desc">Clear and structured communication across technical teams and stakeholders.</p>
+              </article>
+
+              <article class="skill-card card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <circle cx="9" cy="7" r="3"/>
+                    <circle cx="17" cy="9" r="2.5"/>
+                    <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/>
+                    <path d="M15 14c2.5 0 4.5 1.8 4.8 4.5"/>
+                  </svg>
+                </div>
+                <h4 class="skill-name">Teamwork</h4>
+                <p class="skill-desc">Collaborative coordination across cross-functional projects and team environments.</p>
+              </article>
+
+              <article class="skill-card card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <polygon points="12 2 15 8.5 22 9.3 17 14 18.5 21 12 17.5 5.5 21 7 14 2 9.3 9 8.5 12 2"/>
+                  </svg>
+                </div>
+                <h4 class="skill-name">Problem Solving</h4>
+                <p class="skill-desc">Analytical root-cause identification and systematic issue resolution.</p>
+              </article>
+
+              <article class="skill-card card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <circle cx="12" cy="12" r="9"/>
+                    <polyline points="12 7 12 12 15.5 14"/>
+                  </svg>
+                </div>
+                <h4 class="skill-name">Time Management</h4>
+                <p class="skill-desc">Effective prioritization and reliable execution across concurrent responsibilities.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Languages -->
+          <div class="skills-group reveal" data-delay="140">
+            <div class="skills-group-header">
+              <h3 class="skills-group-title">Languages</h3>
+            </div>
+
+            <div class="skills-grid skills-grid-2">
+              <article class="skill-card card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M5 8l6 6"/>
+                    <path d="M4 14l6-6 2-3"/>
+                    <path d="M2 5h12"/>
+                    <path d="M7 2h1"/>
+                    <path d="M22 22l-5-10-5 10"/>
+                    <path d="M14 18h6"/>
+                  </svg>
+                </div>
+                <h4 class="skill-name">Bahasa Indonesia</h4>
+                <p class="skill-desc">Native proficiency for professional, academic, and technical communication.</p>
+              </article>
+
+              <article class="skill-card card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <circle cx="12" cy="12" r="9"/>
+                    <line x1="2" y1="12" x2="22" y2="12"/>
+                    <path d="M12 3a15 15 0 0 1 4 9 15 15 0 0 1-4 9 15 15 0 0 1-4-9 15 15 0 0 1 4-9z"/>
+                  </svg>
+                </div>
+                <h4 class="skill-name">English</h4>
+                <p class="skill-desc">Working proficiency for technical documentation, engineering workflows, and collaboration.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4B. PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container section-bubble">
+        <header class="section-header reveal">
+          <span class="section-index">04 / PROJECTS</span>
+          <h2 class="section-title" id="projects-title">Academic &amp; Technical Projects</h2>
+          <p class="section-subtitle">Applied engineering projects developed during university coursework.</p>
+        </header>
+
+        <div class="experience-grid" id="projectsGrid">
+          <!-- Project 1: Cyber Flare -->
+          <article class="card experience-card reveal" data-delay="40">
+            <div class="experience-top">
+              <div>
+                <span class="badge badge-pink">Academic Project &bull; IoT</span>
+                <h3 class="experience-role">Cyber Flare</h3>
+                <p class="experience-org">IoT-Based Early Fire Detection System</p>
+              </div>
+            </div>
+
+            <p class="card-text">
+              Cyber Flare is an IoT-based early fire detection system using a Flame Sensor and ESP32. The system detects fire, automatically activates a buzzer as an alarm, and captures photos when fire is detected. Real-time conditions can be monitored through a web server with real-time camera monitoring and remote access powered by ngrok.
+            </p>
+
+            <div class="tag-row">
+              <span class="tag">ESP32</span>
+              <span class="tag">Flame Sensor</span>
+              <span class="tag">IoT</span>
+              <span class="tag">Web Server</span>
+              <span class="tag">Real-Time</span>
+              <span class="tag">ngrok</span>
+            </div>
+
+            <div class="exp-docs">
+              <div class="exp-docs-head">
+                <span class="mono-label">DOCUMENTATION</span>
+                <button type="button" class="exp-docs-all-btn" data-gallery-open="cyberflare" data-gallery-index="0">
+                  View all 3 photos
+                </button>
+              </div>
+              <div class="exp-docs-grid" data-gallery-group="cyberflare">
+                <button type="button" class="exp-doc-thumb" data-gallery-open="cyberflare" data-gallery-index="0" aria-label="View Cyber Flare photo 1: Group photo with the project team">
+                  <img src="assets/projects/cyber-flare-1.jpeg" alt="Group photo with the Cyber Flare project team" loading="lazy">
+                </button>
+                <button type="button" class="exp-doc-thumb" data-gallery-open="cyberflare" data-gallery-index="1" aria-label="View Cyber Flare photo 2: PCB design in EasyEDA">
+                  <img src="assets/projects/cyber-flare-2.jpeg" alt="Cyber Flare PCB layout design in EasyEDA" loading="lazy">
+                </button>
+                <button type="button" class="exp-doc-thumb" data-gallery-open="cyberflare" data-gallery-index="2" aria-label="View Cyber Flare photo 3: Fire System Dashboard">
+                  <img src="assets/projects/cyber-flare-3.jpeg" alt="Cyber Flare Fire System Dashboard with live ESP32-CAM stream" loading="lazy">
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Project 2: 900 MHz Microstrip Patch Antenna -->
+          <article class="card experience-card reveal" data-delay="100">
+            <div class="experience-top">
+              <div>
+                <span class="badge badge-pink">Academic Project &bull; RF &amp; Antenna</span>
+                <h3 class="experience-role">900 MHz Rectangular Microstrip Patch Antenna for LoRa</h3>
+                <p class="experience-org">Politeknik Negeri Semarang</p>
+              </div>
+            </div>
+
+            <p class="card-text">
+              Designed and developed a 900 MHz rectangular microstrip patch antenna for LoRa communication, covering CST Studio Suite simulation, PCB etching and soldering, and testing with a Vector Network Analyzer (VNA) and Spectrum Analyzer.
+            </p>
+
+            <div class="tag-row">
+              <span class="tag">Antenna</span>
+              <span class="tag">LoRa</span>
+              <span class="tag">CST Studio Suite</span>
+              <span class="tag">PCB Design</span>
+              <span class="tag">VNA</span>
+              <span class="tag">Spectrum Analyzer</span>
+            </div>
+
+            <div class="exp-docs">
+              <div class="exp-docs-head">
+                <span class="mono-label">DOCUMENTATION</span>
+                <button type="button" class="exp-docs-all-btn" data-gallery-open="antenna" data-gallery-index="0">
+                  View all 6 photos
+                </button>
+              </div>
+              <div class="exp-docs-grid" data-gallery-group="antenna">
+                <button type="button" class="exp-doc-thumb" data-gallery-open="antenna" data-gallery-index="0" aria-label="View antenna project photo 1: Fabricated 900 MHz patch antenna">
+                  <img src="assets/projects/antenna/antenna-2.jpg" alt="Fabricated 900 MHz rectangular microstrip patch antenna with SMA connector" loading="lazy">
+                </button>
+                <button type="button" class="exp-doc-thumb" data-gallery-open="antenna" data-gallery-index="1" aria-label="View antenna project photo 2: Vector Network Analyzer measurement">
+                  <img src="assets/projects/antenna/antenna-3.jpg" alt="Vector Network Analyzer S11 and SWR measurement at 900 MHz" loading="lazy">
+                </button>
+                <button type="button" class="exp-doc-thumb exp-doc-thumb-more" data-gallery-open="antenna" data-gallery-index="2" aria-label="View antenna project photo 3 and 3 more photos">
+                  <img src="assets/projects/antenna/antenna-4.jpg" alt="Multimeter continuity and PCB copper check" loading="lazy">
+                  <span class="exp-doc-overlay">+3</span>
+                </button>
+                <img src="assets/projects/antenna/antenna-5.jpg" alt="Pair of fabricated 900 MHz patch antennas during RF testing" class="exp-doc-hidden-source" hidden data-caption="Pair of fabricated 900 MHz microstrip patch antennas during RF testing">
+                <img src="assets/projects/antenna/antenna-etching.jpg" alt="PCB etching process for the 900 MHz microstrip patch antenna" class="exp-doc-hidden-source" hidden data-caption="PCB etching process">
+                <img src="assets/projects/antenna/antenna-soldering.jpg" alt="Soldering the SMA connector onto the fabricated 900 MHz patch antenna" class="exp-doc-hidden-source" hidden data-caption="Soldering process">
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Network Design & RAB for Semarang City Archives & Library Building -->
+          <article class="card experience-card reveal" data-delay="140">
+            <div class="experience-top">
+              <div>
+                <span class="badge badge-pink">Academic Project &bull; Network Planning</span>
+                <h3 class="experience-role">Building Network Design &amp; Cost Estimation (RAB)</h3>
+                <p class="experience-org">Dinas Arsip dan Perpustakaan Kota Semarang</p>
+              </div>
+            </div>
+
+            <p class="card-text">
+              Designed an Extended Star LAN architecture across two library floors and an office building using Cisco Packet Tracer, implementing 5 segmented VLANs (VLAN 10&ndash;50), centralized DHCP, and fiber-optic backbone links. Conducted room-level device analysis, connectivity testing, and infrastructure Cost Estimation (RAB).
+            </p>
+
+            <div class="tag-row">
+              <span class="tag">Extended Star Topology</span>
+              <span class="tag">VLAN Segmentation</span>
+              <span class="tag">Cisco Packet Tracer</span>
+              <span class="tag">Cost Estimation</span>
+            </div>
+
+            <div class="exp-docs">
+              <div class="exp-docs-head">
+                <span class="mono-label">DOCUMENTATION</span>
+                <button type="button" class="exp-docs-all-btn" data-gallery-open="networkdesign" data-gallery-index="0">
+                  View all 2 photos
+                </button>
+              </div>
+              <div class="exp-docs-grid" data-gallery-group="networkdesign">
+                <button type="button" class="exp-doc-thumb" data-gallery-open="networkdesign" data-gallery-index="0" aria-label="View Network Design photo 1: Cisco Packet Tracer topology">
+                  <img src="assets/projects/network-design/topology.png" alt="Extended Star network topology simulation in Cisco Packet Tracer" loading="lazy" data-caption="Extended Star network topology across Office Building, Library Floor 1, and Library Floor 2 in Cisco Packet Tracer">
+                </button>
+                <button type="button" class="exp-doc-thumb" data-gallery-open="networkdesign" data-gallery-index="1" aria-label="View Network Design photo 2: Building and room documentation">
+                  <img src="assets/projects/network-design/site-survey.jpeg" alt="Dinas Arsip dan Perpustakaan Kota Semarang rooms and access point installation" loading="lazy" data-caption="Site documentation of Dinas Arsip dan Perpustakaan Kota Semarang rooms and Access Point placement">
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Final Year Project (On-Going) -->
+          <article class="card experience-card reveal" data-delay="180">
+            <div class="experience-top">
+              <div>
+                <span class="badge badge-pink">Final Year Project &bull; On-Going</span>
+                <h3 class="experience-role">Real-Time Fiber Optic Link Health Monitoring System</h3>
+                <p class="experience-org">SFP+ DOM Telemetry on Ruckus ICX Switches with AI-Assisted Analysis</p>
+              </div>
+            </div>
+
+            <p class="card-text">
+              Currently developing a real-time fiber optic link health monitoring system utilizing SFP+ Digital Optical Monitoring (DOM) telemetry (TX/RX optical power, temperature, and laser bias current) polled from Ruckus ICX switches via SNMP, stored in InfluxDB, and visualized in Grafana. Planned integration includes AI-driven trend analysis and automated diagnostic recommendations on the dashboard for proactive fault prevention.
+            </p>
+
+            <div class="tag-row">
+              <span class="tag">SFP+ DOM</span>
+              <span class="tag">Ruckus ICX</span>
+              <span class="tag">SNMP &amp; Python</span>
+              <span class="tag">InfluxDB &amp; Grafana</span>
+              <span class="tag">AI Diagnostics</span>
+            </div>
+
+            <div class="exp-docs">
+              <div class="exp-docs-head">
+                <span class="mono-label">DOCUMENTATION</span>
+                <span class="exp-docs-status">Documentation not yet available &mdash; project still in progress</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE -->
+    <section class="section section-tinted" id="experience" aria-labelledby="experience-title">
+      <div class="container section-bubble">
+        <header class="section-header reveal">
+          <span class="section-index">05 / EXPERIENCE</span>
+          <h2 class="section-title" id="experience-title">Internship &amp; Organizational Experience</h2>
+          <p class="section-subtitle">Hands-on industry internship in network operations and active involvement in campus organization.</p>
+        </header>
+
+        <div class="experience-grid" id="experienceGrid">
+          <!-- A. Professional Experience -->
+          <article class="card experience-card reveal" data-category="internship" data-delay="40">
+            <div class="experience-top">
+              <div>
+                <span class="badge badge-pink">Internship</span>
+                <h3 class="experience-role">Network Operations Intern</h3>
+                <p class="experience-org">PT Integrasi Jaringan Ekosistem (Weave)</p>
+              </div>
+            </div>
+
+            <p class="card-text">
+              Supported field and operations teams in FTTH asset management, railway station equipment migrations, and MPLS network monitoring and troubleshooting.
+            </p>
+
+            <ul class="bullet-list">
+              <li>Managed and validated FTTH network assets, including coordinates, asset identification, naming standards, and network documentation.</li>
+              <li>Processed and mapped Fiber Optic and FTTH assets and routes, validating data against KMZ files and network topology.</li>
+              <li>Performed on-site network operations across multiple railway stations, including CRS and Huawei equipment migration, SFP installation and activation, Nokia MPLS router activation, core and port validation, and Viberlink migration.</li>
+              <li>Monitored and troubleshot Huawei and Nokia MPLS networks, verifying interfaces, VLANs, MAC addresses, ARP tables, and connectivity.</li>
+              <li>Configured CRS/CRS326 devices and performed network acquisition, device validation, and troubleshooting.</li>
+            </ul>
+
+            <div class="tag-row">
+              <span class="tag">FTTH</span>
+              <span class="tag">MPLS</span>
+              <span class="tag">CRS/CRS326</span>
+              <span class="tag">Huawei &amp; Nokia</span>
+              <span class="tag">Network Operations</span>
+            </div>
+
+            <div class="exp-docs">
+              <div class="exp-docs-head">
+                <span class="mono-label">DOCUMENTATION</span>
+                <button type="button" class="exp-docs-all-btn" data-gallery-open="internship" data-gallery-index="0">
+                  View all 9 photos
+                </button>
+              </div>
+              <div class="exp-docs-grid" data-gallery-group="internship">
+                <button type="button" class="exp-doc-thumb" data-gallery-open="internship" data-gallery-index="0" aria-label="View internship photo 1: MikroTik CRS326 configuration">
+                  <img src="assets/internship/intern-1.jpg" alt="MikroTik CRS326 switch configuration via laptop" loading="lazy" data-caption="MikroTik CRS326 Cloud Router Switch configuration via WinBox">
+                </button>
+                <button type="button" class="exp-doc-thumb" data-gallery-open="internship" data-gallery-index="1" aria-label="View internship photo 2: FTTH network asset and coordinate documentation">
+                  <img src="assets/internship/intern-5.jpg" alt="FTTH network asset and coordinate documentation sheet" loading="lazy" data-caption="FTTH network asset validation and coordinate documentation">
+                </button>
+                <button type="button" class="exp-doc-thumb exp-doc-thumb-more" data-gallery-open="internship" data-gallery-index="2" aria-label="View internship photo 3 and 6 more photos">
+                  <img src="assets/internship/intern-2.jpg" alt="On-site network equipment migration team" loading="lazy" data-caption="CRS device migration at Cikoya Station">
+                  <span class="exp-doc-overlay">+6</span>
+                </button>
+                <!-- Hidden extra photos in DOM for gallery modal -->
+                <img src="assets/internship/intern-3.jpg" alt="Fiber optic and Nokia ONT rack patching" class="exp-doc-hidden-source" hidden data-caption="Viberlink migration at Jatibarang Station">
+                <img src="assets/internship/intern-4.jpg" alt="Optical Power Meter measurement at fiber cabinet" class="exp-doc-hidden-source" hidden data-caption="Core validation for Paledang &lt;&gt; Bogor and Paledang &lt;&gt; Batutulis stations using OPM">
+                <img src="assets/internship/intern-6.jpg" alt="Fiber optic patch panel and rack cabling check" class="exp-doc-hidden-source" hidden data-caption="Nokia MPLS router activation at Klari and Cikarang &lt;&gt; Cikampek core alignment">
+                <img src="assets/internship/intern-7.jpg" alt="On-site network operations team in Jakarta Utara" class="exp-doc-hidden-source" hidden data-caption="Kampung Bandan &lt;&gt; Ancol core alignment and validation at Ancol Station">
+                <img src="assets/internship/intern-8.jpg" alt="Internship colleagues at WEAVE office" class="exp-doc-hidden-source" hidden data-caption="Group photo with the OAM FTTH division team">
+                <img src="assets/internship/intern-9.jpg" alt="Network Operations and internship team group photo" class="exp-doc-hidden-source" hidden data-caption="Group photo with the Network Development team">
+              </div>
+            </div>
+          </article>
+
+          <!-- B. Organizational Experience -->
+          <article class="card experience-card reveal" data-category="organization" data-delay="120">
+            <div class="experience-top">
+              <div>
+                <span class="badge badge-pink">Organization</span>
+                <h3 class="experience-role">Staff of Public Relations</h3>
+                <p class="experience-org">Polytechnic English Conversation Club (PECC)</p>
+                <p class="experience-suborg">Politeknik Negeri Semarang</p>
+              </div>
+            </div>
+
+            <p class="card-text">
+              Coordinated internal communications, digital media outreach, and event leadership across student club initiatives and campus competitions.
+            </p>
+
+            <ul class="bullet-list">
+              <li>Handled internal communications and official correspondence, contributing to more than 10 PECC activities.</li>
+              <li>Managed PECC's Instagram and promotional materials, including content planning, copywriting, and promotional design.</li>
+              <li>Served as Head of Publication and Documentation (PDD) for internal events.</li>
+              <li>Served as Vice Chief Organizer for the Hection 12.0 Head Committee Election and English Internal Competition 2024.</li>
+              <li>Led Internal Public Relations for the PECC Anniversary and Charity Event, coordinating committees, communications, and documentation.</li>
+            </ul>
+
+            <div class="tag-row">
+              <span class="tag">Public Relations</span>
+              <span class="tag">Social Media</span>
+              <span class="tag">Publication &amp; Documentation</span>
+              <span class="tag">Communication</span>
+            </div>
+
+            <div class="exp-docs">
+              <div class="exp-docs-head">
+                <span class="mono-label">DOCUMENTATION</span>
+                <button type="button" class="exp-docs-all-btn" data-gallery-open="organization" data-gallery-index="0">
+                  View all 5 photos
+                </button>
+              </div>
+              <div class="exp-docs-grid" data-gallery-group="organization">
+                <button type="button" class="exp-doc-thumb" data-gallery-open="organization" data-gallery-index="0" aria-label="View PECC photo 1: PECC outdoor activity">
+                  <img src="assets/pecc/pecc-1.jpeg" alt="PECC members outdoor activity at Politeknik Negeri Semarang" loading="lazy">
+                </button>
+                <button type="button" class="exp-doc-thumb" data-gallery-open="organization" data-gallery-index="1" aria-label="View PECC photo 2: PECC competition trophies">
+                  <img src="assets/pecc/pecc-2.jpeg" alt="PECC event trophy celebration" loading="lazy">
+                </button>
+                <button type="button" class="exp-doc-thumb exp-doc-thumb-more" data-gallery-open="organization" data-gallery-index="2" aria-label="View PECC photo 3 and 3 more photos">
+                  <img src="assets/pecc/pecc-3.jpeg" alt="PECC Public Relations Department ID cards" loading="lazy">
+                  <span class="exp-doc-overlay">+2</span>
+                </button>
+                <img src="assets/pecc/pecc-4.jpeg" alt="PECC Public Relations Department team at Polines" class="exp-doc-hidden-source" hidden data-caption="PECC activity documentation">
+                <img src="assets/pecc/pecc-5.jpg" alt="Friendship Night event backdrop preparation" class="exp-doc-hidden-source" hidden data-caption="PECC activity documentation">
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CERTIFICATIONS & TRAINING -->
+    <section class="section section-blush" id="certifications" aria-labelledby="certifications-title">
+      <div class="container section-bubble">
+        <header class="section-header reveal">
+          <span class="section-index">06 / CERTIFICATIONS &amp; TRAINING</span>
+          <h2 class="section-title" id="certifications-title">Certifications &amp; Training</h2>
+          <p class="section-subtitle">Verified industry internship credentials and networking certifications organized by category.</p>
+        </header>
+
+        <!-- Segmented Category Selector -->
+        <div class="cert-selector-wrap reveal" data-delay="60">
+          <div class="cert-segmented-control" role="tablist" aria-label="Certificate categories">
+            <button
+              type="button"
+              class="cert-segment-btn active"
+              id="certTabAcademic"
+              role="tab"
+              aria-selected="true"
+              aria-controls="certPanelAcademic"
+              data-cert-category="academic"
+            >
+              <span>Academic</span>
+            </button>
+            <button
+              type="button"
+              class="cert-segment-btn"
+              id="certTabInternship"
+              role="tab"
+              aria-selected="false"
+              aria-controls="certPanelInternship"
+              data-cert-category="internship"
+            >
+              <span>Internship</span>
+            </button>
+            <button
+              type="button"
+              class="cert-segment-btn"
+              id="certTabOrganization"
+              role="tab"
+              aria-selected="false"
+              aria-controls="certPanelOrganization"
+              data-cert-category="organization"
+            >
+              <span>Organization</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Panel 2: Internship -->
+        <div
+          class="cert-panel"
+          id="certPanelInternship"
+          role="tabpanel"
+          aria-labelledby="certTabInternship"
+          data-cert-panel="internship"
+          hidden
+        >
+          <div class="certificates-grid certificates-grid-single">
+            <article class="card certificate-card certificate-card-featured">
+              <div class="certificate-header">
+                <h3 class="certificate-title">Certificate of Internship</h3>
+                <p class="certificate-issuer">PT. Integrasi Jaringan Ekosistem (WEAVE)</p>
+                <p class="certificate-role">Position: Inventory Management Support</p>
+                <p class="certificate-date">2 February &ndash; 31 July 2026</p>
+              </div>
+
+              <div class="certificate-media certificate-media-clickable" data-gallery-open="cert_internship" data-gallery-index="0" role="button" tabindex="0" aria-label="Open Certificate of Internship">
+                <img
+                  src="assets/sertif%20magang%20fix.jpeg"
+                  alt="Certificate of Internship from PT. Integrasi Jaringan Ekosistem (WEAVE)"
+                  width="1600"
+                  height="1174"
+                  loading="lazy"
+                >
+              </div>
+
+              <div class="certificate-footer">
+                <button
+                  type="button"
+                  class="certificate-link"
+                  data-gallery-open="cert_internship"
+                  data-gallery-index="0"
+                >
+                  <span>View Certificate</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"/>
+                    <polyline points="7 7 17 7 17 17"/>
+                  </svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Category Panel 1: Academic (Default Active) -->
+        <div
+          class="cert-panel is-active"
+          id="certPanelAcademic"
+          role="tabpanel"
+          aria-labelledby="certTabAcademic"
+          data-cert-panel="academic"
+        >
+          <div class="certificates-grid certificates-grid-academic">
+            <!-- Academic Certificate 1 -->
+            <article class="card certificate-card">
+              <div class="certificate-header">
+                <h3 class="certificate-title">CCNA: Enterprise Networking, Security, and Automation</h3>
+                <p class="certificate-issuer">Cisco Networking Academy &bull; Semarang State Polytechnic</p>
+                <p class="certificate-date">February 2026</p>
+              </div>
+
+              <div class="certificate-media certificate-media-clickable" data-gallery-open="cert_academic" data-gallery-index="0" role="button" tabindex="0" aria-label="Open CCNA ENSA certificate">
+                <img
+                  src="assets/thumb-ccna-ensa.png"
+                  alt="CCNA: Enterprise Networking, Security, and Automation certificate preview"
+                  width="1860"
+                  height="1260"
+                  loading="lazy"
+                >
+              </div>
+
+              <div class="certificate-footer">
+                <button
+                  type="button"
+                  class="certificate-link"
+                  data-gallery-open="cert_academic"
+                  data-gallery-index="0"
+                >
+                  <span>View Certificate</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"/>
+                    <polyline points="7 7 17 7 17 17"/>
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Academic Certificate 2 -->
+            <article class="card certificate-card">
+              <div class="certificate-header">
+                <h3 class="certificate-title">CCNA: Switching, Routing, and Wireless Essentials</h3>
+                <p class="certificate-issuer">Cisco Networking Academy &bull; Semarang State Polytechnic</p>
+                <p class="certificate-date">June 2025</p>
+              </div>
+
+              <div class="certificate-media certificate-media-clickable" data-gallery-open="cert_academic" data-gallery-index="1" role="button" tabindex="0" aria-label="Open CCNA SRWE certificate">
+                <img
+                  src="assets/thumb-ccna-srwe.png"
+                  alt="CCNA: Switching, Routing, and Wireless Essentials certificate preview"
+                  width="1860"
+                  height="1260"
+                  loading="lazy"
+                >
+              </div>
+
+              <div class="certificate-footer">
+                <button
+                  type="button"
+                  class="certificate-link"
+                  data-gallery-open="cert_academic"
+                  data-gallery-index="1"
+                >
+                  <span>View Certificate</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"/>
+                    <polyline points="7 7 17 7 17 17"/>
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Academic Certificate 3 -->
+            <article class="card certificate-card">
+              <div class="certificate-header">
+                <h3 class="certificate-title">CCNA: Introduction to Networks</h3>
+                <p class="certificate-issuer">Cisco Networking Academy &bull; Semarang State Polytechnic</p>
+                <p class="certificate-date">December 2024</p>
+              </div>
+
+              <div class="certificate-media certificate-media-clickable" data-gallery-open="cert_academic" data-gallery-index="2" role="button" tabindex="0" aria-label="Open CCNA ITN certificate">
+                <img
+                  src="assets/thumb-ccna-itn.png"
+                  alt="CCNA: Introduction to Networks certificate preview"
+                  width="1860"
+                  height="1260"
+                  loading="lazy"
+                >
+              </div>
+
+              <div class="certificate-footer">
+                <button
+                  type="button"
+                  class="certificate-link"
+                  data-gallery-open="cert_academic"
+                  data-gallery-index="2"
+                >
+                  <span>View Certificate</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"/>
+                    <polyline points="7 7 17 7 17 17"/>
+                  </svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Category Panel 3: Organization -->
+        <div
+          class="cert-panel"
+          id="certPanelOrganization"
+          role="tabpanel"
+          aria-labelledby="certTabOrganization"
+          data-cert-panel="organization"
+          hidden
+        >
+          <div class="certificates-grid certificates-grid-single">
+            <article class="card certificate-card certificate-card-featured">
+              <div class="certificate-header">
+                <h3 class="certificate-title">Certificate of Organization</h3>
+                <p class="certificate-issuer">Polytechnic English Conversation Club (PECC) &bull; Politeknik Negeri Semarang</p>
+                <p class="certificate-role">Position: Staff of Public Relation Department</p>
+                <p class="certificate-date">2024/2025 Term</p>
+              </div>
+
+              <div class="certificate-media certificate-media-clickable" data-gallery-open="cert_organization" data-gallery-index="0" role="button" tabindex="0" aria-label="Open PECC Certificate">
+                <img
+                  src="assets/thumb-sertif-pecc.png"
+                  alt="Certificate of Organization from Polytechnic English Conversation Club (PECC)"
+                  loading="lazy"
+                >
+                <img
+                  src="assets/thumb-sertif-pecc-p2.png"
+                  alt="PECC Organizational Score Transcript"
+                  class="exp-doc-hidden-source"
+                  hidden
+                >
+              </div>
+
+              <div class="certificate-footer">
+                <button
+                  type="button"
+                  class="certificate-link"
+                  data-gallery-open="cert_organization"
+                  data-gallery-index="0"
+                >
+                  <span>View Certificate</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"/>
+                    <polyline points="7 7 17 7 17 17"/>
+                  </svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+      <div class="container section-bubble">
+        <div class="contact-layout">
+          <header class="section-header reveal">
+            <span class="section-index">07 / CONTACT</span>
+            <h2 class="section-title" id="contact-title">Let&rsquo;s Connect</h2>
+            <p class="section-subtitle">
+              Open for networking, internship follow-ups, technical collaboration, and opportunities in telecommunication and network engineering.
+            </p>
+          </header>
+
+          <div class="contact-grid reveal" data-delay="100">
+            <!-- Email Card -->
+            <div class="contact-card">
+              <div class="contact-card-head">
+                <span class="mono-label">01 / EMAIL</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <h3 class="contact-label">Email</h3>
+              <p class="contact-value">
+                <a href="mailto:salwaaw11@gmail.com" class="contact-inline-link" id="emailValue">salwaaw11@gmail.com</a>
+              </p>
+              <div class="contact-actions">
+                <a href="mailto:salwaaw11@gmail.com" class="btn btn-light btn-sm">
+                  <span>Send Email</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"/>
+                    <polyline points="7 7 17 7 17 17"/>
+                  </svg>
+                </a>
+                <button type="button" class="btn btn-ghost-light btn-sm" id="copyEmailBtn" data-copy="salwaaw11@gmail.com">
+                  Copy Address
+                </button>
+              </div>
+            </div>
+
+            <!-- LinkedIn Card -->
+            <div class="contact-card">
+              <div class="contact-card-head">
+                <span class="mono-label">02 / LINKEDIN</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </div>
+              <h3 class="contact-label">LinkedIn</h3>
+              <p class="contact-value">
+                <a
+                  href="https://www.linkedin.com/in/salwaanindyaa/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-inline-link"
+                >LinkedIn Profile</a>
+              </p>
+              <div class="contact-actions">
+                <a
+                  href="https://www.linkedin.com/in/salwaanindyaa/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-light btn-sm"
+                >
+                  <span>LinkedIn Profile</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"/>
+                    <polyline points="7 7 17 7 17 17"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- GitHub Card -->
+            <div class="contact-card">
+              <div class="contact-card-head">
+                <span class="mono-label">03 / GITHUB</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+              </div>
+              <h3 class="contact-label">GitHub</h3>
+              <p class="contact-value">
+                <a
+                  href="https://github.com/salwaanindya04"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-inline-link"
+                >github.com/salwaanindya04</a>
+              </p>
+              <div class="contact-actions">
+                <a
+                  href="https://github.com/salwaanindya04"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-light btn-sm"
+                >
+                  <span>GitHub Profile</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"/>
+                    <polyline points="7 7 17 7 17 17"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Smooth Running Telecom Focus Ticker -->
+      <div class="telecom-ticker" aria-hidden="true">
+        <div class="telecom-ticker-track">
+          <span class="ticker-item">FTTH</span><span class="ticker-sep"></span>
+          <span class="ticker-item">FWA</span><span class="ticker-sep"></span>
+          <span class="ticker-item">MPLS</span><span class="ticker-sep"></span>
+          <span class="ticker-item">Network Monitoring</span><span class="ticker-sep"></span>
+          <span class="ticker-item">Network Troubleshooting</span><span class="ticker-sep"></span>
+          <span class="ticker-item">KMZ Topology Mapping</span><span class="ticker-sep"></span>
+          <span class="ticker-item">Huawei &amp; Nokia</span><span class="ticker-sep"></span>
+          <span class="ticker-item">CRS/CRS326</span><span class="ticker-sep"></span>
+          <span class="ticker-item">FTTH</span><span class="ticker-sep"></span>
+          <span class="ticker-item">FWA</span><span class="ticker-sep"></span>
+          <span class="ticker-item">MPLS</span><span class="ticker-sep"></span>
+          <span class="ticker-item">Network Monitoring</span><span class="ticker-sep"></span>
+          <span class="ticker-item">Network Troubleshooting</span><span class="ticker-sep"></span>
+          <span class="ticker-item">KMZ Topology Mapping</span><span class="ticker-sep"></span>
+          <span class="ticker-item">Huawei &amp; Nokia</span><span class="ticker-sep"></span>
+          <span class="ticker-item">CRS/CRS326</span><span class="ticker-sep"></span>
+        </div>
+      </div>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-identity">
+        <p class="footer-name">Salwa Anindya Wahono</p>
+        <p class="footer-meta">D4 in Telecommunication Engineering &mdash; Politeknik Negeri Semarang</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+
+        <a href="#certifications">Certifications &amp; Training</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="currentYear"></span> Salwa Anindya Wahono. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <!-- Experience Documentation Gallery Modal -->
+  <div class="gallery-modal" id="galleryModal" hidden role="dialog" aria-modal="true" aria-labelledby="galleryModalTitle">
+    <div class="gallery-modal-backdrop" data-gallery-close></div>
+    <div class="gallery-modal-dialog">
+      <div class="gallery-modal-head">
+        <div>
+          <span class="mono-label" id="galleryCounter">1 / 5</span>
+          <h3 class="gallery-modal-title" id="galleryModalTitle">Internship Documentation</h3>
+          <p class="gallery-modal-caption" id="galleryCaption"></p>
+        </div>
+        <button type="button" class="gallery-modal-close" data-gallery-close aria-label="Close gallery">&times;</button>
+      </div>
+
+      <div class="gallery-stage">
+        <button type="button" class="gallery-nav-btn gallery-prev" id="galleryPrev" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"/>
+          </svg>
+        </button>
+        <img id="galleryMainImg" src="" alt="" class="gallery-main-img">
+        <button type="button" class="gallery-nav-btn gallery-next" id="galleryNext" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="gallery-strip" id="galleryStrip"></div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="backToTop"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Subtle Status Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
