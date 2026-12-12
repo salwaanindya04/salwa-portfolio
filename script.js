@@ -1033,7 +1033,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       soft_title: "Soft Skills",
       soft_1_name: "Communication",
-      soft_1_desc: "Clear and structured communication across technical teams and stakeholders.",
+      soft_1_desc: "Clear and structured communication across technical teams and project partners.",
       soft_2_name: "Teamwork",
       soft_2_desc: "Collaborative coordination across cross-functional projects and team environments.",
       soft_3_name: "Problem Solving",
@@ -1077,7 +1077,7 @@ document.addEventListener("DOMContentLoaded", () => {
       exp_sub: "Hands-on industry internship in network operations and active involvement in campus organization.",
       exp_intern_badge: "Internship",
       exp_intern_role: "Network Operations Intern",
-      exp_intern_desc: "Supported field and operations teams in FTTH asset management, railway station equipment migrations, and MPLS network monitoring and troubleshooting.",
+      exp_intern_desc: "Gained hands-on industry experience in telecommunication network operations, infrastructure support, and field validation.",
       exp_i_1: "Managed and validated FTTH network assets, including coordinates, asset identification, naming standards, and network documentation.",
       exp_i_2: "Processed and mapped Fiber Optic and FTTH assets and routes, validating data against KMZ files and network topology.",
       exp_i_3: "Performed on-site network operations across multiple railway stations, including CRS and Huawei equipment migration, SFP installation and activation, Nokia MPLS router activation, core and port validation, and Viberlink migration.",
@@ -1087,7 +1087,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       exp_org_badge: "Organization",
       exp_org_role: "Staff of Public Relations",
-      exp_org_desc: "Coordinated internal communications, digital media outreach, and event leadership across student club initiatives and campus competitions.",
+      exp_org_desc: "Contributed to student organization operations through internal communications, digital publication, and campus event coordination.",
       exp_o_1: "Handled internal communications and official correspondence, contributing to more than 10 PECC activities.",
       exp_o_2: "Managed PECC's Instagram and promotional materials, including content planning, copywriting, and promotional design.",
       exp_o_3: "Served as Head of Publication and Documentation (PDD) for internal events.",
@@ -1160,7 +1160,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       soft_title: "Soft Skills",
       soft_1_name: "Komunikasi",
-      soft_1_desc: "Komunikasi yang jelas dan terstruktur bersama tim teknis maupun pemangku kepentingan.",
+      soft_1_desc: "Komunikasi yang jelas dan terstruktur bersama tim teknis maupun rekan proyek.",
       soft_2_name: "Kerja Sama Tim",
       soft_2_desc: "Koordinasi kolaboratif lintas tim dalam proyek maupun lingkungan kerja.",
       soft_3_name: "Pemecahan Masalah",
@@ -1204,7 +1204,7 @@ document.addEventListener("DOMContentLoaded", () => {
       exp_sub: "Pengalaman magang industri di bidang operasional jaringan serta keaktifan di organisasi kampus.",
       exp_intern_badge: "Magang",
       exp_intern_role: "Network Operations Intern",
-      exp_intern_desc: "Mendukung tim lapangan dan operasional dalam pengelolaan aset FTTH, migrasi perangkat di stasiun kereta api, serta pemantauan dan troubleshooting jaringan MPLS.",
+      exp_intern_desc: "Memperoleh pengalaman industri langsung dalam operasional jaringan telekomunikasi, dukungan infrastruktur, dan validasi lapangan.",
       exp_i_1: "Mengelola dan memvalidasi aset jaringan FTTH, meliputi koordinat, identifikasi aset, standar penamaan, dan dokumentasi jaringan.",
       exp_i_2: "Mengolah dan memetakan aset serta jalur Fiber Optic dan FTTH dengan memvalidasi data terhadap file KMZ dan topologi jaringan.",
       exp_i_3: "Melakukan operasional jaringan langsung di beberapa stasiun kereta api, termasuk migrasi perangkat CRS dan Huawei, pemasangan serta aktivasi SFP, aktivasi router MPLS Nokia, validasi core dan port, serta migrasi Viberlink.",
@@ -1214,7 +1214,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       exp_org_badge: "Organisasi",
       exp_org_role: "Staff of Public Relations",
-      exp_org_desc: "Mengkoordinasikan komunikasi internal, publikasi media digital, dan kepanitiaan acara dalam berbagai kegiatan UKM dan kompetisi kampus.",
+      exp_org_desc: "Berkontribusi dalam operasional organisasi kemahasiswaan melalui komunikasi internal, publikasi digital, dan koordinasi acara kampus.",
       exp_o_1: "Menangani komunikasi internal dan surat-menyurat resmi, serta berkontribusi pada lebih dari 10 kegiatan PECC.",
       exp_o_2: "Mengelola akun Instagram dan materi promosi PECC, termasuk perencanaan konten, copywriting, dan desain publikasi.",
       exp_o_3: "Menjabat sebagai Kepala Divisi Publikasi dan Dokumentasi (PDD) untuk kegiatan internal.",

@@ -3136,3 +3136,15 @@ main {
     height: 118px;
   }
 }
+
+
+/* Justify paragraph & sentence blocks for clean left-right alignment */
+.hero-description,
+.section-subtitle,
+.tools-intro,
+.card-text,
+.skill-desc,
+.bullet-list li {
+  text-align: justify;
+  text-justify: inter-word;
+}
